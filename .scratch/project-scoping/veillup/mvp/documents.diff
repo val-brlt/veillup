@@ -1,0 +1,1396 @@
+diff --git a/docs/docs-project/BACKLOG.md b/docs/docs-project/BACKLOG.md
+new file mode 100644
+index 0000000..4a16f83
+--- /dev/null
++++ b/docs/docs-project/BACKLOG.md
+@@ -0,0 +1,32 @@
++# Backlog fonctionnel
++
++Le [MVP](MVP.md) établit le périmètre indispensable. Les pistes de ce document restent à cadrer avant une inclusion dans un périmètre approuvé.
++
++## Besoins futurs et évolutions différées
++
++- [FEAT-012 — Consulter l’historique des veillups vus](modules/publication-actions/view-history.md) — Souhait de pouvoir revoir la liste des veillups affichés, reporté en Q11 et Q12. Prolonge l’état vu de [FEAT-003 — Donner la priorité aux veillups jamais vus](modules/feed/prioritize-unseen.md). Décision proposée. Développement et livraison inconnus.
++- [FEAT-013 — Gérer sa sélection personnelle et ses flux RSS](modules/personalization/manage-personal-sources.md) — Gestion individuelle persistante et ajout de flux RSS personnels différés en Q14 et Q19. Prolonge [FEAT-005 — Filtrer le fil par auteur et par catégorie](modules/personalization/filter-feed.md) et [FEAT-009 — Gérer le catalogue des auteurs](modules/collection/manage-collection-catalog.md). Décision proposée. Développement et livraison inconnus.
++- [FEAT-014 — Découvrir des discussions et des dépôts](modules/feed/discover-discussions-and-repos.md) — Formats de publication différés en Q17 et Q20. Prolonge [FEAT-002 — Parcourir le fil de veillups](modules/feed/browse-feed.md) et [FEAT-010 — Collecter et normaliser les sources](modules/collection/collect-publications.md). Décision proposée. Développement et livraison inconnus.
++- [FEAT-015 — Enrichir les publications avec l’IA](modules/enrichment/enrich-publications.md) — Résumés, extraction d’informations, traduction et explication de concepts. Brief et Q8. Prolonge [FEAT-002 — Parcourir le fil de veillups](modules/feed/browse-feed.md). Décision proposée. Développement et livraison inconnus.
++- [FEAT-016 — Classer et recommander des veillups avec l’IA](modules/enrichment/classify-and-recommend.md) — Classification, score de pertinence personnalisé et recommandations. Brief. Prolonge [FEAT-003 — Donner la priorité aux veillups jamais vus](modules/feed/prioritize-unseen.md) et [FEAT-004 — Suivre des thématiques](modules/personalization/follow-topics.md). Décision proposée. Développement et livraison inconnus.
++- [FEAT-017 — Rechercher des veillups par le sens](modules/enrichment/semantic-search.md) — Recherche sémantique envisagée dans le brief. Décision proposée. Développement et livraison inconnus.
++- [FEAT-018 — Recevoir des récapitulatifs périodiques](modules/learning/receive-digests.md) — Digests quotidiens ou hebdomadaires envisagés dans le brief. Décision proposée. Développement et livraison inconnus.
++- [FEAT-019 — Organiser des collections personnelles](modules/publication-actions/manage-collections.md) — Piste du brief, distincte de la liste de favoris du MVP [FEAT-007 — Conserver des veillups en favoris](modules/publication-actions/save-favorites.md). Décision proposée. Développement et livraison inconnus.
++- [FEAT-020 — Recevoir des notifications intelligentes](modules/learning/receive-smart-notifications.md) — Piste du brief. Décision proposée. Développement et livraison inconnus.
++- [FEAT-021 — Consulter des statistiques d’apprentissage](modules/learning/view-learning-statistics.md) — Piste du brief. Décision proposée. Développement et livraison inconnus.
++- [FEAT-022 — Synchroniser sa veille entre appareils](modules/account/sync-across-devices.md) — Piste du brief. Complète le retour au même compte de [FEAT-001 — Créer un compte et accéder à Veillup](modules/account/access-account.md). Décision proposée. Développement et livraison inconnus.
++- [FEAT-023 — Découvrir des publications d’autres domaines](modules/feed/expand-subject-areas.md) — Piste du brief, au-delà de la couverture technologique initiale de [FEAT-009 — Gérer le catalogue des auteurs](modules/collection/manage-collection-catalog.md). Décision proposée. Développement et livraison inconnus.
++- [FEAT-024 — Participer à des fonctionnalités communautaires](modules/community/community-features.md) — Piste du brief. Le comportement attendu reste à cadrer. Décision proposée. Développement et livraison inconnus.
++- Collecte via des agrégateurs — évolution reportée en revue documentaire pour étendre [FEAT-010 — Collecter et normaliser les sources](modules/collection/collect-publications.md) aux sites qui regroupent des liens vers les publications de plusieurs auteurs. Décision proposée. Développement et livraison inconnus.
++- Déduplication sémantique — piste proposée pour enrichir [FEAT-011 — Dédupliquer les sources](modules/collection/deduplicate-publications.md). Développement et livraison inconnus.
++
++## Propositions et décisions ouvertes
++
++- Suivi de sujets — décision ouverte sur sa différence avec [FEAT-004 — Suivre des thématiques](modules/personalization/follow-topics.md). Développement et livraison inconnus.
++
++## Éléments rejetés
++
++- Accès anonyme au fil — écarté pour le MVP. La règle approuvée figure dans [FEAT-001 — Créer un compte et accéder à Veillup](modules/account/access-account.md). Développement et livraison inconnus.
++- Marquage comme lu — écarté pour le MVP. L’état vu est défini dans [FEAT-003 — Donner la priorité aux veillups jamais vus](modules/feed/prioritize-unseen.md). Développement et livraison inconnus.
++
++[Résumé de cadrage approuvé](SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/account/access-account.md b/docs/docs-project/modules/account/access-account.md
+new file mode 100644
+index 0000000..4cfeb57
+--- /dev/null
++++ b/docs/docs-project/modules/account/access-account.md
+@@ -0,0 +1,38 @@
++---
++id: FEAT-001
++module: account
++decision_status: approved
++scope: mvp
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-001 — Créer un compte et accéder à Veillup
++
++## Objectif utilisateur
++
++Créer un compte et retrouver sa veille lors des visites suivantes.
++
++## Comportement attendu
++
++La connexion ouvre l’accès au fil. Les thématiques suivies et les favoris sont rattachés au compte.
++
++## Critères d'acceptation validés
++
++- Une personne crée son compte, se connecte et trouve un fil déjà alimenté lors de cette première connexion.
++- Après déconnexion, une tentative d’accès au fil demande une connexion.
++- La personne retrouve ses préférences et ses favoris lorsqu’elle se reconnecte au même compte, y compris si elle a dû récupérer son accès.
++
++## Dépendances fonctionnelles
++
++Fil préalimenté dès la première connexion, dont les données proviennent de [FEAT-010 — Collecter et normaliser les publications](../../modules/collection/collect-publications.md). La connexion elle-même est indépendante de la collecte.
++
++## Questions ouvertes
++
++Les modalités de connexion et de récupération d’accès seront définies dans les phases suivantes.
++
++## Traçabilité
++
++Q2, Q9, Q23. [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/account/MODULE.md b/docs/docs-project/modules/account/MODULE.md
+new file mode 100644
+index 0000000..2ffc317
+--- /dev/null
++++ b/docs/docs-project/modules/account/MODULE.md
+@@ -0,0 +1,18 @@
++# Compte
++
++## Objectif
++
++Donner accès au fil et retrouver sa veille avec le même compte.
++
++## Périmètre
++
++Le MVP comprend la création de compte, la connexion, la déconnexion et la récupération d’accès.
++
++## Fonctionnalités
++
++- [FEAT-001 — Créer un compte et accéder à Veillup](access-account.md)
++- [FEAT-022 — Synchroniser sa veille entre appareils](sync-across-devices.md) — piste future.
++
++## Dépendances et points ouverts
++
++Le fil préalimenté dépend de la collecte. Les modalités de connexion et la synchronisation multi-appareils restent des décisions distinctes.
+diff --git a/docs/docs-project/modules/account/sync-across-devices.md b/docs/docs-project/modules/account/sync-across-devices.md
+new file mode 100644
+index 0000000..9304de8
+--- /dev/null
++++ b/docs/docs-project/modules/account/sync-across-devices.md
+@@ -0,0 +1,32 @@
++---
++id: FEAT-022
++module: account
++decision_status: proposed
++scope: future
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-022 — Synchroniser sa veille entre appareils
++
++## Objectif utilisateur
++
++Retrouver sa veille en passant d’un appareil à un autre.
++
++## Comportement attendu
++
++Envisager la synchronisation de la veille entre appareils.
++
++## Dépendances fonctionnelles
++
++Les dépendances seront précisées lors du cadrage de cette évolution.
++
++## Questions ouvertes
++
++Les données à synchroniser et les règles de synchronisation restent à cadrer.
++
++## Traçabilité
++
++Piste du brief. Complète le retour au même compte de [FEAT-001 — Créer un compte et accéder à Veillup](../../modules/account/access-account.md). [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/collection/collect-publications.md b/docs/docs-project/modules/collection/collect-publications.md
+new file mode 100644
+index 0000000..1eea797
+--- /dev/null
++++ b/docs/docs-project/modules/collection/collect-publications.md
+@@ -0,0 +1,39 @@
++---
++id: FEAT-010
++module: collection
++decision_status: approved
++scope: mvp
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-010 — Collecter et normaliser les sources
++
++## Objectif utilisateur
++
++Recevoir régulièrement des publications techniques exploitables dans le fil.
++
++## Comportement attendu
++
++Veillup récupère automatiquement les sources directement auprès des auteurs actifs du catalogue, en privilégiant leurs flux RSS ou Atom et leurs API officielles. La collecte est périodique, traite les erreurs, respecte les limites d’usage, normalise les entrées et conserve les métadonnées nécessaires.
++
++## Critères d'acceptation validés
++
++- Un article, un billet, une annonce technique ou une publication de recherche obtenu directement auprès de son auteur peut être retenu si le nom de l’auteur, le titre, la date de publication et le lien de la source sont disponibles.
++- Une publication connue uniquement par un lien relayé par un agrégateur reste hors du fil du MVP.
++- Lorsque la description d’origine et l’image sont disponibles, elles peuvent être reprises dans le veillup.
++- Lorsqu’un flux ou une API est temporairement indisponible, les veillups déjà collectés restent disponibles et les autres accès actifs continuent d’alimenter le fil.
++
++## Dépendances fonctionnelles
++
++[FEAT-009 — Gérer le catalogue des auteurs](../../modules/collection/manage-collection-catalog.md) pour les auteurs et leurs accès de collecte gérés par Veillup.
++
++## Questions ouvertes
++
++La fréquence et les modalités de collecte, de normalisation et de traitement des erreurs restent à définir.
++
++## Traçabilité
++
++Brief, Q20, Q22, Q25 et Q26, précisés par la [revue du périmètre MVP](../../MVP.md#source-de-cadrage). [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/collection/deduplicate-publications.md b/docs/docs-project/modules/collection/deduplicate-publications.md
+new file mode 100644
+index 0000000..b1ab470
+--- /dev/null
++++ b/docs/docs-project/modules/collection/deduplicate-publications.md
+@@ -0,0 +1,37 @@
++---
++id: FEAT-011
++module: collection
++decision_status: approved
++scope: mvp
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-011 — Dédupliquer les sources
++
++## Objectif utilisateur
++
++Retrouver un seul veillup pour une même source, même si Veillup la collecte plusieurs fois.
++
++## Comportement attendu
++
++La source est la référence de la déduplication. Plusieurs entrées pointant vers la même source représentent le même veillup.
++
++## Critères d'acceptation validés
++
++- Si deux flux d’un auteur pointent vers le même article d’origine, le fil comporte un seul veillup pour cet article.
++- Deux articles originaux distincts consacrés à la même annonce restent deux veillups.
++
++## Dépendances fonctionnelles
++
++[FEAT-010 — Collecter et normaliser les sources](../../modules/collection/collect-publications.md) pour disposer des entrées et du lien de leur source.
++
++## Questions ouvertes
++
++Les modalités d’identification des liens d’origine restent à définir.
++
++## Traçabilité
++
++Q7 et résumé des dépendances. Le scénario de collecte suit la [revue du périmètre MVP](../../MVP.md#source-de-cadrage). [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/collection/manage-collection-catalog.md b/docs/docs-project/modules/collection/manage-collection-catalog.md
+new file mode 100644
+index 0000000..5ff087a
+--- /dev/null
++++ b/docs/docs-project/modules/collection/manage-collection-catalog.md
+@@ -0,0 +1,37 @@
++---
++id: FEAT-009
++module: collection
++decision_status: approved
++scope: mvp
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-009 — Gérer le catalogue des auteurs
++
++## Objectif utilisateur
++
++Trouver des publications couvrant les premiers domaines de veille dès la première connexion.
++
++## Comportement attendu
++
++Veillup gère l’ajout, le retrait, l’activation et la désactivation des auteurs du catalogue. Les flux et API de chaque auteur sont intégrables indépendamment et utilisés selon leurs conditions d’usage.
++
++## Critères d'acceptation validés
++
++- La sélection initiale active couvre l’IA, le développement logiciel et l’infrastructure.
++- Une personne qui se connecte pour la première fois trouve un fil alimenté par cette sélection.
++
++## Dépendances fonctionnelles
++
++Accès direct à des sources exploitables dans les trois domaines selon les modalités autorisées. Les auteurs nommés dans le brief restent candidats selon ces critères.
++
++## Questions ouvertes
++
++Les auteurs précis restent à choisir après vérification de leur couverture, des conditions d’accès à leurs flux et API et des métadonnées fournies.
++
++## Traçabilité
++
++Brief, Q2, Q19 et Q27, précisés par la [revue du périmètre MVP](../../MVP.md#source-de-cadrage). [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/collection/MODULE.md b/docs/docs-project/modules/collection/MODULE.md
+new file mode 100644
+index 0000000..4880d8b
+--- /dev/null
++++ b/docs/docs-project/modules/collection/MODULE.md
+@@ -0,0 +1,19 @@
++# Collecte
++
++## Objectif
++
++Alimenter le fil avec des publications admissibles, identifiées et dédupliquées.
++
++## Périmètre
++
++Le MVP comprend le catalogue des auteurs géré par Veillup et la collecte périodique des sources directement auprès de ces auteurs. Chaque intégration peut fonctionner indépendamment.
++
++## Fonctionnalités
++
++- [FEAT-009 — Gérer le catalogue des auteurs](manage-collection-catalog.md)
++- [FEAT-010 — Collecter et normaliser les sources](collect-publications.md)
++- [FEAT-011 — Dédupliquer les sources](deduplicate-publications.md)
++
++## Dépendances et points ouverts
++
++La sélection des auteurs dépend de leur couverture, des métadonnées disponibles et des conditions d’usage de leurs flux et API.
+diff --git a/docs/docs-project/modules/community/community-features.md b/docs/docs-project/modules/community/community-features.md
+new file mode 100644
+index 0000000..4867111
+--- /dev/null
++++ b/docs/docs-project/modules/community/community-features.md
+@@ -0,0 +1,32 @@
++---
++id: FEAT-024
++module: community
++decision_status: proposed
++scope: future
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-024 — Participer à des fonctionnalités communautaires
++
++## Objectif utilisateur
++
++Explorer les usages collectifs de la veille.
++
++## Comportement attendu
++
++Envisager des fonctionnalités communautaires.
++
++## Dépendances fonctionnelles
++
++Les dépendances seront précisées lors du cadrage de cette évolution.
++
++## Questions ouvertes
++
++Les usages, les participants et les comportements attendus restent à cadrer.
++
++## Traçabilité
++
++Piste du brief. Le comportement attendu reste à cadrer. [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/community/MODULE.md b/docs/docs-project/modules/community/MODULE.md
+new file mode 100644
+index 0000000..b56824b
+--- /dev/null
++++ b/docs/docs-project/modules/community/MODULE.md
+@@ -0,0 +1,17 @@
++# Communauté
++
++## Objectif
++
++Étudier les usages collectifs de la veille.
++
++## Périmètre
++
++La piste communautaire reste à cadrer après le MVP.
++
++## Fonctionnalités
++
++- [FEAT-024 — Participer à des fonctionnalités communautaires](community-features.md) — piste future.
++
++## Dépendances et points ouverts
++
++Les usages et les comportements attendus restent à préciser.
+diff --git a/docs/docs-project/modules/enrichment/classify-and-recommend.md b/docs/docs-project/modules/enrichment/classify-and-recommend.md
+new file mode 100644
+index 0000000..f2fbe7f
+--- /dev/null
++++ b/docs/docs-project/modules/enrichment/classify-and-recommend.md
+@@ -0,0 +1,32 @@
++---
++id: FEAT-016
++module: enrichment
++decision_status: proposed
++scope: future
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-016 — Classer et recommander des veillups avec l’IA
++
++## Objectif utilisateur
++
++Découvrir des publications qui correspondent à ses centres d’intérêt.
++
++## Comportement attendu
++
++Envisager une classification assistée par IA, des scores de pertinence personnalisés et des recommandations.
++
++## Dépendances fonctionnelles
++
++Les dépendances seront précisées lors du cadrage de cette évolution.
++
++## Questions ouvertes
++
++Les signaux de pertinence, la place de ces résultats dans le fil et leurs effets sur les règles du MVP restent à cadrer.
++
++## Traçabilité
++
++Classification, score de pertinence personnalisé et recommandations. Brief. Prolonge [FEAT-003 — Donner la priorité aux veillups jamais vus](../../modules/feed/prioritize-unseen.md) et [FEAT-004 — Suivre des thématiques](../../modules/personalization/follow-topics.md). [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/enrichment/enrich-publications.md b/docs/docs-project/modules/enrichment/enrich-publications.md
+new file mode 100644
+index 0000000..b1b811f
+--- /dev/null
++++ b/docs/docs-project/modules/enrichment/enrich-publications.md
+@@ -0,0 +1,32 @@
++---
++id: FEAT-015
++module: enrichment
++decision_status: proposed
++scope: future
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-015 — Enrichir les publications avec l’IA
++
++## Objectif utilisateur
++
++Comprendre plus rapidement une publication et les concepts qu’elle présente.
++
++## Comportement attendu
++
++Envisager des résumés automatiques, l’extraction d’informations essentielles, la traduction et l’explication de concepts techniques. La découverte des publications d’origine continue de fonctionner sans IA.
++
++## Dépendances fonctionnelles
++
++Les dépendances seront précisées lors du cadrage de cette évolution.
++
++## Questions ouvertes
++
++Les enrichissements retenus et leurs critères de qualité restent à cadrer.
++
++## Traçabilité
++
++Résumés, extraction d’informations, traduction et explication de concepts. Brief et Q8. Prolonge [FEAT-002 — Parcourir le fil de veillups](../../modules/feed/browse-feed.md). [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/enrichment/MODULE.md b/docs/docs-project/modules/enrichment/MODULE.md
+new file mode 100644
+index 0000000..dbaa061
+--- /dev/null
++++ b/docs/docs-project/modules/enrichment/MODULE.md
+@@ -0,0 +1,19 @@
++# Enrichissement
++
++## Objectif
++
++Étudier les compléments possibles aux publications et à leur découverte.
++
++## Périmètre
++
++Les fiches de ce module décrivent des pistes après le MVP.
++
++## Fonctionnalités
++
++- [FEAT-015 — Enrichir les publications avec l’IA](enrich-publications.md) — piste future.
++- [FEAT-016 — Classer et recommander des veillups avec l’IA](classify-and-recommend.md) — piste future.
++- [FEAT-017 — Rechercher des veillups par le sens](semantic-search.md) — piste future.
++
++## Dépendances et points ouverts
++
++Les usages de l’IA seront cadrés en préservant le fonctionnement du fil sans modèle d’intelligence artificielle.
+diff --git a/docs/docs-project/modules/enrichment/semantic-search.md b/docs/docs-project/modules/enrichment/semantic-search.md
+new file mode 100644
+index 0000000..de66f6b
+--- /dev/null
++++ b/docs/docs-project/modules/enrichment/semantic-search.md
+@@ -0,0 +1,32 @@
++---
++id: FEAT-017
++module: enrichment
++decision_status: proposed
++scope: future
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-017 — Rechercher des veillups par le sens
++
++## Objectif utilisateur
++
++Retrouver des publications à partir d’une idée ou d’un concept.
++
++## Comportement attendu
++
++Envisager une recherche sémantique dans les publications.
++
++## Dépendances fonctionnelles
++
++Les dépendances seront précisées lors du cadrage de cette évolution.
++
++## Questions ouvertes
++
++Le périmètre et les résultats attendus de la recherche restent à cadrer.
++
++## Traçabilité
++
++Recherche sémantique envisagée dans le brief. [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/feed/browse-feed.md b/docs/docs-project/modules/feed/browse-feed.md
+new file mode 100644
+index 0000000..91ef978
+--- /dev/null
++++ b/docs/docs-project/modules/feed/browse-feed.md
+@@ -0,0 +1,38 @@
++---
++id: FEAT-002
++module: feed
++decision_status: approved
++scope: mvp
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-002 — Parcourir le fil de veillups
++
++## Objectif utilisateur
++
++Découvrir des publications techniques à son rythme depuis un téléphone.
++
++## Comportement attendu
++
++Le fil vertical présente un veillup par écran et charge progressivement les suivants. Chaque veillup présente une source dans sa langue d’origine. Le titre, le nom de l’auteur, la date de publication et le lien de la source sont requis.
++
++## Critères d'acceptation validés
++
++- La personne peut parcourir plusieurs veillups successifs, puis atteindre la suite du fil lorsqu’il reste des résultats.
++- Un veillup présente le titre, le nom de l’auteur et la date. La description d’origine et l’image apparaissent lorsqu’elles sont fournies.
++- Une publication peut apparaître avec une description ou une image manquante. Une publication privée d’une donnée obligatoire, par exemple la date de l’original, reste hors du fil.
++
++## Dépendances fonctionnelles
++
++[FEAT-001 — Créer un compte et accéder à Veillup](../../modules/account/access-account.md) pour l’accès au compte et [FEAT-011 — Dédupliquer les publications d’origine](../../modules/collection/deduplicate-publications.md) pour disposer de veillups uniques issus de la collecte.
++
++## Questions ouvertes
++
++Le format des dates récentes, inspiré de formulations comme « il y a 3 heures », et la composition des veillups seront précisés en UX.
++
++## Traçabilité
++
++Brief, Q8, Q9, Q10, Q21, Q25, Q26. [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/feed/discover-discussions-and-repos.md b/docs/docs-project/modules/feed/discover-discussions-and-repos.md
+new file mode 100644
+index 0000000..c5eda29
+--- /dev/null
++++ b/docs/docs-project/modules/feed/discover-discussions-and-repos.md
+@@ -0,0 +1,32 @@
++---
++id: FEAT-014
++module: feed
++decision_status: proposed
++scope: future
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-014 — Découvrir des discussions et des dépôts
++
++## Objectif utilisateur
++
++Découvrir des ressources techniques issues de discussions et de dépôts.
++
++## Comportement attendu
++
++Envisager de présenter des discussions et des dépôts en tant que formats de publication à part entière.
++
++## Dépendances fonctionnelles
++
++Les dépendances seront précisées lors du cadrage de cette évolution.
++
++## Questions ouvertes
++
++Les conditions d’admission et la place de ces formats dans le fil restent à cadrer.
++
++## Traçabilité
++
++Formats de publication différés en Q17 et Q20. Prolonge [FEAT-002 — Parcourir le fil de veillups](../../modules/feed/browse-feed.md) et [FEAT-010 — Collecter et normaliser les sources](../../modules/collection/collect-publications.md). [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/feed/expand-subject-areas.md b/docs/docs-project/modules/feed/expand-subject-areas.md
+new file mode 100644
+index 0000000..fd894a4
+--- /dev/null
++++ b/docs/docs-project/modules/feed/expand-subject-areas.md
+@@ -0,0 +1,32 @@
++---
++id: FEAT-023
++module: feed
++decision_status: proposed
++scope: future
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-023 — Découvrir des publications d’autres domaines
++
++## Objectif utilisateur
++
++Découvrir des publications utiles dans d’autres domaines.
++
++## Comportement attendu
++
++Envisager une extension progressive de la couverture éditoriale au-delà des premiers domaines technologiques.
++
++## Dépendances fonctionnelles
++
++Les dépendances seront précisées lors du cadrage de cette évolution.
++
++## Questions ouvertes
++
++Les domaines à retenir et leurs critères de sélection restent à cadrer.
++
++## Traçabilité
++
++Piste du brief, au-delà de la couverture technologique initiale de [FEAT-009 — Gérer le catalogue des auteurs](../../modules/collection/manage-collection-catalog.md). [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/feed/MODULE.md b/docs/docs-project/modules/feed/MODULE.md
+new file mode 100644
+index 0000000..0fd2c56
+--- /dev/null
++++ b/docs/docs-project/modules/feed/MODULE.md
+@@ -0,0 +1,20 @@
++# Fil de veille
++
++## Objectif
++
++Permettre de découvrir des publications technologiques en parcourant un fil vertical.
++
++## Périmètre
++
++Le MVP présente des veillups et donne la priorité aux publications jamais vues.
++
++## Fonctionnalités
++
++- [FEAT-002 — Parcourir le fil de veillups](browse-feed.md)
++- [FEAT-003 — Donner la priorité aux veillups jamais vus](prioritize-unseen.md)
++- [FEAT-014 — Découvrir des discussions et des dépôts](discover-discussions-and-repos.md) — piste future.
++- [FEAT-023 — Découvrir des publications d’autres domaines](expand-subject-areas.md) — piste future.
++
++## Dépendances et points ouverts
++
++Le fil utilise les veillups issus de la collecte et applique les règles de sélection de la personne.
+diff --git a/docs/docs-project/modules/feed/prioritize-unseen.md b/docs/docs-project/modules/feed/prioritize-unseen.md
+new file mode 100644
+index 0000000..cd9e481
+--- /dev/null
++++ b/docs/docs-project/modules/feed/prioritize-unseen.md
+@@ -0,0 +1,38 @@
++---
++id: FEAT-003
++module: feed
++decision_status: approved
++scope: mvp
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-003 — Donner la priorité aux veillups jamais vus
++
++## Objectif utilisateur
++
++Découvrir en priorité les publications qui n’ont pas encore été vues.
++
++## Comportement attendu
++
++Un veillup devient vu lorsqu’il s’affiche comme élément principal du fil pour la personne. Le fil présente d’abord les veillups admissibles jamais vus. Les veillups vus auparavant peuvent suivre. Les deux groupes sont chacun triés de la publication la plus récente à la plus ancienne.
++
++## Critères d'acceptation validés
++
++- Quand une personne passe au veillup suivant sans ouvrir le lien d’origine, le veillup qui occupait l’écran principal est considéré comme vu.
++- Lors d’un parcours suivant, une publication admissible jamais vue apparaît avant une publication déjà vue, même si cette dernière est plus récente.
++- Dans un même parcours, une publication apparaît au plus une fois.
++
++## Dépendances fonctionnelles
++
++[FEAT-002 — Parcourir le fil de veillups](../../modules/feed/browse-feed.md) pour l’affichage qui rend le veillup vu et [FEAT-001 — Créer un compte et accéder à Veillup](../../modules/account/access-account.md) pour le contexte du compte.
++
++## Questions ouvertes
++
++Les décisions fonctionnelles de cette fiche sont couvertes par le résumé.
++
++## Traçabilité
++
++Q4, Q6, Q11, Q18. [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/learning/MODULE.md b/docs/docs-project/modules/learning/MODULE.md
+new file mode 100644
+index 0000000..dcaf518
+--- /dev/null
++++ b/docs/docs-project/modules/learning/MODULE.md
+@@ -0,0 +1,19 @@
++# Suivi de la veille et de l’apprentissage
++
++## Objectif
++
++Étudier les moyens de retrouver les publications importantes et de suivre ce que la veille apporte.
++
++## Périmètre
++
++Les fiches de ce module décrivent des pistes après le MVP.
++
++## Fonctionnalités
++
++- [FEAT-018 — Recevoir des récapitulatifs périodiques](receive-digests.md) — piste future.
++- [FEAT-020 — Recevoir des notifications intelligentes](receive-smart-notifications.md) — piste future.
++- [FEAT-021 — Consulter des statistiques d’apprentissage](view-learning-statistics.md) — piste future.
++
++## Dépendances et points ouverts
++
++Les besoins, critères et conditions de fonctionnement restent à cadrer.
+diff --git a/docs/docs-project/modules/learning/receive-digests.md b/docs/docs-project/modules/learning/receive-digests.md
+new file mode 100644
+index 0000000..0a93b19
+--- /dev/null
++++ b/docs/docs-project/modules/learning/receive-digests.md
+@@ -0,0 +1,32 @@
++---
++id: FEAT-018
++module: learning
++decision_status: proposed
++scope: future
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-018 — Recevoir des récapitulatifs périodiques
++
++## Objectif utilisateur
++
++Retrouver les publications importantes d’une période.
++
++## Comportement attendu
++
++Envisager des récapitulatifs quotidiens ou hebdomadaires.
++
++## Dépendances fonctionnelles
++
++Les dépendances seront précisées lors du cadrage de cette évolution.
++
++## Questions ouvertes
++
++Le contenu, la périodicité et le mode de consultation des récapitulatifs restent à cadrer.
++
++## Traçabilité
++
++Digests quotidiens ou hebdomadaires envisagés dans le brief. [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/learning/receive-smart-notifications.md b/docs/docs-project/modules/learning/receive-smart-notifications.md
+new file mode 100644
+index 0000000..8c349f0
+--- /dev/null
++++ b/docs/docs-project/modules/learning/receive-smart-notifications.md
+@@ -0,0 +1,32 @@
++---
++id: FEAT-020
++module: learning
++decision_status: proposed
++scope: future
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-020 — Recevoir des notifications intelligentes
++
++## Objectif utilisateur
++
++Être informé de publications utiles au bon moment.
++
++## Comportement attendu
++
++Envisager des notifications intelligentes.
++
++## Dépendances fonctionnelles
++
++Les dépendances seront précisées lors du cadrage de cette évolution.
++
++## Questions ouvertes
++
++Les événements qui peuvent déclencher une notification et les règles de préférence restent à cadrer.
++
++## Traçabilité
++
++Piste du brief. [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/learning/view-learning-statistics.md b/docs/docs-project/modules/learning/view-learning-statistics.md
+new file mode 100644
+index 0000000..5ce667c
+--- /dev/null
++++ b/docs/docs-project/modules/learning/view-learning-statistics.md
+@@ -0,0 +1,32 @@
++---
++id: FEAT-021
++module: learning
++decision_status: proposed
++scope: future
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-021 — Consulter des statistiques d’apprentissage
++
++## Objectif utilisateur
++
++Suivre ce que la veille aide à apprendre.
++
++## Comportement attendu
++
++Envisager la consultation de statistiques d’apprentissage.
++
++## Dépendances fonctionnelles
++
++Les dépendances seront précisées lors du cadrage de cette évolution.
++
++## Questions ouvertes
++
++Les indicateurs et leur interprétation restent à cadrer.
++
++## Traçabilité
++
++Piste du brief. [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/personalization/filter-feed.md b/docs/docs-project/modules/personalization/filter-feed.md
+new file mode 100644
+index 0000000..55c4c45
+--- /dev/null
++++ b/docs/docs-project/modules/personalization/filter-feed.md
+@@ -0,0 +1,38 @@
++---
++id: FEAT-005
++module: personalization
++decision_status: approved
++scope: mvp
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-005 — Filtrer le fil par auteur et par catégorie
++
++## Objectif utilisateur
++
++Cibler ponctuellement les publications d’un auteur ou d’une catégorie.
++
++## Comportement attendu
++
++Un filtre réduit la sélection courante du fil. Le nom utilisé dans le filtre Auteur correspond au nom de l’auteur affiché sur le veillup.
++
++## Critères d'acceptation validés
++
++- Un article admis dans le fil et récupéré depuis un flux de Cloudflare affiche Cloudflare comme auteur et se retrouve sous ce nom dans le filtre.
++- Si le fil tient déjà compte des thématiques suivies, appliquer un filtre réduit cette sélection.
++- Quand un filtre donne une sélection vide, il reste actif et Veillup signale le résultat vide.
++
++## Dépendances fonctionnelles
++
++[FEAT-002 — Parcourir le fil de veillups](../../modules/feed/browse-feed.md) pour la sélection et le nom de l’auteur affiché, [FEAT-004 — Suivre des thématiques](../../modules/personalization/follow-topics.md) lorsque la sélection est déjà réduite par le suivi de thématiques.
++
++## Questions ouvertes
++
++Les commandes de filtrage et la présentation du résultat vide restent à définir en UX.
++
++## Traçabilité
++
++Brief, Q5, Q13, Q19, Q22 et Q26, précisé par la [revue du périmètre MVP](../../MVP.md#source-de-cadrage). [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/personalization/follow-topics.md b/docs/docs-project/modules/personalization/follow-topics.md
+new file mode 100644
+index 0000000..2bf224e
+--- /dev/null
++++ b/docs/docs-project/modules/personalization/follow-topics.md
+@@ -0,0 +1,38 @@
++---
++id: FEAT-004
++module: personalization
++decision_status: approved
++scope: mvp
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-004 — Suivre des thématiques
++
++## Objectif utilisateur
++
++Retrouver dans le fil des publications qui correspondent à ses centres d’intérêt.
++
++## Comportement attendu
++
++Une thématique est une catégorie que la personne peut suivre. Le suivi persiste sur le compte, et le classement des veillups en thématiques est disponible sans modèle d’intelligence artificielle.
++
++## Critères d'acceptation validés
++
++- Une personne qui suit IA et Sécurité peut retrouver dans son fil un veillup relevant de Sécurité, même si ce veillup ne relève pas aussi de l’IA.
++- Lorsqu’aucune thématique n’est suivie, le fil part des sources collectées auprès des auteurs actifs du catalogue.
++- La personne retrouve les thématiques suivies en se reconnectant au même compte.
++
++## Dépendances fonctionnelles
++
++[FEAT-001 — Créer un compte et accéder à Veillup](../../modules/account/access-account.md) pour conserver le suivi, [FEAT-002 — Parcourir le fil de veillups](../../modules/feed/browse-feed.md) pour l’appliquer au fil. Le classement en thématiques est un préalable fonctionnel.
++
++## Questions ouvertes
++
++Les modalités de classement et la liste initiale des thématiques restent à définir.
++
++## Traçabilité
++
++Q5, Q9, Q13, Q19, résumé des dépendances. [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/personalization/manage-personal-sources.md b/docs/docs-project/modules/personalization/manage-personal-sources.md
+new file mode 100644
+index 0000000..2f540cf
+--- /dev/null
++++ b/docs/docs-project/modules/personalization/manage-personal-sources.md
+@@ -0,0 +1,32 @@
++---
++id: FEAT-013
++module: personalization
++decision_status: proposed
++scope: future
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-013 — Gérer sa sélection personnelle et ses flux RSS
++
++## Objectif utilisateur
++
++Adapter durablement les publications incluses dans sa veille.
++
++## Comportement attendu
++
++Envisager une sélection persistante par compte et la possibilité d’ajouter des flux RSS personnels.
++
++## Dépendances fonctionnelles
++
++Les dépendances seront précisées lors du cadrage de cette évolution.
++
++## Questions ouvertes
++
++Les règles de gestion de la sélection personnelle et de ses flux RSS restent à cadrer.
++
++## Traçabilité
++
++Gestion individuelle persistante et ajout de flux RSS personnels différés en Q14 et Q19. Prolonge [FEAT-005 — Filtrer le fil par auteur et par catégorie](../../modules/personalization/filter-feed.md) et [FEAT-009 — Gérer le catalogue des auteurs](../../modules/collection/manage-collection-catalog.md). [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/personalization/MODULE.md b/docs/docs-project/modules/personalization/MODULE.md
+new file mode 100644
+index 0000000..0a83b7b
+--- /dev/null
++++ b/docs/docs-project/modules/personalization/MODULE.md
+@@ -0,0 +1,19 @@
++# Personnalisation
++
++## Objectif
++
++Adapter la sélection du fil aux thématiques et filtres de la personne.
++
++## Périmètre
++
++Le MVP couvre le suivi de thématiques et les filtres par auteur ou catégorie.
++
++## Fonctionnalités
++
++- [FEAT-004 — Suivre des thématiques](follow-topics.md)
++- [FEAT-005 — Filtrer le fil par auteur et par catégorie](filter-feed.md)
++- [FEAT-013 — Gérer sa sélection personnelle et ses flux RSS](manage-personal-sources.md) — piste future.
++
++## Dépendances et points ouverts
++
++Le suivi repose sur des thématiques attribuées aux publications sans IA. La sélection persistante par compte et l’ajout de flux RSS personnels restent des évolutions.
+diff --git a/docs/docs-project/modules/publication-actions/hide-and-restore.md b/docs/docs-project/modules/publication-actions/hide-and-restore.md
+new file mode 100644
+index 0000000..9598687
+--- /dev/null
++++ b/docs/docs-project/modules/publication-actions/hide-and-restore.md
+@@ -0,0 +1,38 @@
++---
++id: FEAT-008
++module: publication-actions
++decision_status: approved
++scope: mvp
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-008 — Masquer et rétablir un veillup
++
++## Objectif utilisateur
++
++Retirer un veillup de son fil et pouvoir le rétablir.
++
++## Comportement attendu
++
++Le masquage s’applique au fil de la personne. Le rétablissement remet le veillup parmi les candidats traités par les règles courantes du fil.
++
++## Critères d'acceptation validés
++
++- Lorsqu’une personne masque un veillup, il disparaît de son fil.
++- Si le veillup masqué était déjà en favori, il reste dans les favoris de cette personne.
++- Après annulation du masquage, le veillup peut réapparaître selon les règles de sélection et d’ordre.
++
++## Dépendances fonctionnelles
++
++[FEAT-002 — Parcourir le fil de veillups](../../modules/feed/browse-feed.md) pour le fil. L’interaction avec [FEAT-007 — Conserver des veillups en favoris](../../modules/publication-actions/save-favorites.md) s’applique quand le veillup a été ajouté aux favoris.
++
++## Questions ouvertes
++
++La manière d’accéder au rétablissement d’un veillup masqué reste à définir en UX.
++
++## Traçabilité
++
++Q15, Q24. [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/publication-actions/manage-collections.md b/docs/docs-project/modules/publication-actions/manage-collections.md
+new file mode 100644
+index 0000000..c6ff849
+--- /dev/null
++++ b/docs/docs-project/modules/publication-actions/manage-collections.md
+@@ -0,0 +1,32 @@
++---
++id: FEAT-019
++module: publication-actions
++decision_status: proposed
++scope: future
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-019 — Organiser des collections personnelles
++
++## Objectif utilisateur
++
++Ranger les publications mises de côté selon ses besoins.
++
++## Comportement attendu
++
++Envisager des collections personnelles, en complément des favoris.
++
++## Dépendances fonctionnelles
++
++Les dépendances seront précisées lors du cadrage de cette évolution.
++
++## Questions ouvertes
++
++Le fonctionnement des collections reste à cadrer.
++
++## Traçabilité
++
++Piste du brief, distincte de la liste de favoris du MVP [FEAT-007 — Conserver des veillups en favoris](../../modules/publication-actions/save-favorites.md). [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/publication-actions/MODULE.md b/docs/docs-project/modules/publication-actions/MODULE.md
+new file mode 100644
+index 0000000..e1d47e4
+--- /dev/null
++++ b/docs/docs-project/modules/publication-actions/MODULE.md
+@@ -0,0 +1,21 @@
++# Actions sur les publications
++
++## Objectif
++
++Permettre à la personne d’agir sur un veillup et de retrouver ce qu’elle met de côté.
++
++## Périmètre
++
++Le MVP couvre l’ouverture de l’original, le partage, les favoris et le masquage réversible.
++
++## Fonctionnalités
++
++- [FEAT-006 — Ouvrir et partager la source](open-and-share.md)
++- [FEAT-007 — Conserver des veillups en favoris](save-favorites.md)
++- [FEAT-008 — Masquer et rétablir un veillup](hide-and-restore.md)
++- [FEAT-012 — Consulter l’historique des veillups vus](view-history.md) — piste future.
++- [FEAT-019 — Organiser des collections personnelles](manage-collections.md) — piste future.
++
++## Dépendances et points ouverts
++
++Les favoris sont associés au compte. L’historique des vues consultable et les collections restent des évolutions.
+diff --git a/docs/docs-project/modules/publication-actions/open-and-share.md b/docs/docs-project/modules/publication-actions/open-and-share.md
+new file mode 100644
+index 0000000..0cdeed7
+--- /dev/null
++++ b/docs/docs-project/modules/publication-actions/open-and-share.md
+@@ -0,0 +1,37 @@
++---
++id: FEAT-006
++module: publication-actions
++decision_status: approved
++scope: mvp
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-006 — Ouvrir et partager la source
++
++## Objectif utilisateur
++
++Accéder à la publication complète et transmettre son lien à quelqu’un.
++
++## Comportement attendu
++
++Le lien de la source est accessible depuis le veillup. L’ouverture reste facultative pendant le parcours du fil. Le partage transmet ce même lien.
++
++## Critères d'acceptation validés
++
++- La personne peut ouvrir la source depuis son veillup.
++- Le destinataire du lien partagé peut suivre le lien de la source sans compte Veillup.
++
++## Dépendances fonctionnelles
++
++[FEAT-002 — Parcourir le fil de veillups](../../modules/feed/browse-feed.md) pour le veillup sélectionné et son lien issu de la collecte.
++
++## Questions ouvertes
++
++L’emplacement du lien d’origine sur le veillup reste à définir en UX.
++
++## Traçabilité
++
++Brief, Q6, Q16, Q21, Q25. [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/publication-actions/save-favorites.md b/docs/docs-project/modules/publication-actions/save-favorites.md
+new file mode 100644
+index 0000000..717ce0c
+--- /dev/null
++++ b/docs/docs-project/modules/publication-actions/save-favorites.md
+@@ -0,0 +1,38 @@
++---
++id: FEAT-007
++module: publication-actions
++decision_status: approved
++scope: mvp
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-007 — Conserver des veillups en favoris
++
++## Objectif utilisateur
++
++Mettre volontairement des veillups de côté pour les retrouver.
++
++## Comportement attendu
++
++Les favoris sont rattachés au compte. La personne peut ajouter un veillup, consulter ses favoris et retirer volontairement un veillup de la liste.
++
++## Critères d'acceptation validés
++
++- Après avoir ajouté un veillup, la personne le retrouve dans ses favoris lorsqu’elle se reconnecte au même compte.
++- Si elle masque ce veillup du fil, elle le retrouve toujours dans ses favoris.
++- Si elle retire le veillup des favoris, il disparaît de sa liste de favoris.
++
++## Dépendances fonctionnelles
++
++[FEAT-001 — Créer un compte et accéder à Veillup](../../modules/account/access-account.md) pour le compte, [FEAT-002 — Parcourir le fil de veillups](../../modules/feed/browse-feed.md) pour la découverte du veillup. La préservation lors d’un masquage relève aussi de [FEAT-008 — Masquer et rétablir un veillup](../../modules/publication-actions/hide-and-restore.md).
++
++## Questions ouvertes
++
++Les décisions fonctionnelles de cette fiche sont couvertes par le résumé.
++
++## Traçabilité
++
++Q6, Q9, Q12, Q15. [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/modules/publication-actions/view-history.md b/docs/docs-project/modules/publication-actions/view-history.md
+new file mode 100644
+index 0000000..2695bbf
+--- /dev/null
++++ b/docs/docs-project/modules/publication-actions/view-history.md
+@@ -0,0 +1,32 @@
++---
++id: FEAT-012
++module: publication-actions
++decision_status: proposed
++scope: future
++planned_versions: []
++development_status: unknown
++delivery_status: unknown
++source: SCOPING-SUMMARY.md
++---
++
++# FEAT-012 — Consulter l’historique des veillups vus
++
++## Objectif utilisateur
++
++Retrouver les veillups affichés lors de parcours précédents.
++
++## Comportement attendu
++
++Proposer la consultation de l’historique des vues après le MVP.
++
++## Dépendances fonctionnelles
++
++Les dépendances seront précisées lors du cadrage de cette évolution.
++
++## Questions ouvertes
++
++Les informations et les modalités de consultation de l’historique restent à cadrer.
++
++## Traçabilité
++
++Souhait de pouvoir revoir la liste des veillups affichés, reporté en Q11 et Q12. Prolonge l’état vu de [FEAT-003 — Donner la priorité aux veillups jamais vus](../../modules/feed/prioritize-unseen.md). [Résumé de cadrage approuvé](../../SCOPING-SUMMARY.md)
+diff --git a/docs/docs-project/MVP.md b/docs/docs-project/MVP.md
+new file mode 100644
+index 0000000..a8e8f85
+--- /dev/null
++++ b/docs/docs-project/MVP.md
+@@ -0,0 +1,50 @@
++---
++scope_id: mvp
++scope_kind: mvp
++status: approved
++source: SCOPING-SUMMARY.md
++---
++# Objectif MVP
++
++Permettre à une personne connectée de découvrir des publications technologiques dans un fil vertical sur mobile, de sélectionner les thématiques qui l’intéressent et de retrouver les veillups qu’elle a conservés. Le MVP fonctionne sans modèle d’intelligence artificielle.
++
++## Objectifs et critères de réussite
++
++- Dès la première connexion, une personne peut parcourir des veillups, identifier leur auteur et accéder à leur source si elle le souhaite.
++- Le fil place les veillups admissibles jamais vus en premier. La personne peut adapter sa sélection et retrouve ses thématiques et favoris en se reconnectant au même compte.
++- La collecte couvre l’IA, le développement logiciel et l’infrastructure. Veillup récupère les sources directement auprès de leurs auteurs. Une source collectée plusieurs fois donne un seul veillup, et le fil reste utilisable si un flux ou une API est temporairement indisponible.
++
++## Fonctionnalités incluses
++
++- [FEAT-001 — Créer un compte et accéder à Veillup](modules/account/access-account.md)
++- [FEAT-002 — Parcourir le fil de veillups](modules/feed/browse-feed.md)
++- [FEAT-003 — Donner la priorité aux veillups jamais vus](modules/feed/prioritize-unseen.md)
++- [FEAT-004 — Suivre des thématiques](modules/personalization/follow-topics.md)
++- [FEAT-005 — Filtrer le fil par auteur et par catégorie](modules/personalization/filter-feed.md)
++- [FEAT-006 — Ouvrir et partager la source](modules/publication-actions/open-and-share.md)
++- [FEAT-007 — Conserver des veillups en favoris](modules/publication-actions/save-favorites.md)
++- [FEAT-008 — Masquer et rétablir un veillup](modules/publication-actions/hide-and-restore.md)
++- [FEAT-009 — Gérer le catalogue des auteurs](modules/collection/manage-collection-catalog.md)
++- [FEAT-010 — Collecter et normaliser les sources](modules/collection/collect-publications.md)
++- [FEAT-011 — Dédupliquer les sources](modules/collection/deduplicate-publications.md)
++
++## Dépendances et décisions ouvertes
++
++- Le compte permet l’accès au fil et la continuité des préférences. La sélection initiale dépend de flux et d’API d’auteurs compatibles avec les exigences de couverture, de métadonnées et d’usage. Voir [FEAT-001 — Créer un compte et accéder à Veillup](modules/account/access-account.md) et [FEAT-009 — Gérer le catalogue des auteurs](modules/collection/manage-collection-catalog.md).
++- La date de publication, l’état vu et le classement par thématique alimentent la sélection et l’ordre du fil. Voir [FEAT-003 — Donner la priorité aux veillups jamais vus](modules/feed/prioritize-unseen.md) et [FEAT-004 — Suivre des thématiques](modules/personalization/follow-topics.md).
++- Le lien de la source sert à l’ouverture, au partage et à la déduplication. Voir [FEAT-006 — Ouvrir et partager la source](modules/publication-actions/open-and-share.md) et [FEAT-011 — Dédupliquer les sources](modules/collection/deduplicate-publications.md).
++- Les modalités de connexion, de classement et de collecte restent à définir. La composition des veillups, le format des dates récentes et l’emplacement du lien d’origine seront examinés en UX.
++
++## Limites et exclusions
++
++Veillup gère le catalogue des auteurs au lancement. La collecte via des agrégateurs, l’historique des vues consultable, la sélection persistante par compte, les flux RSS personnels et les discussions et dépôts comme formats de publication sont des évolutions. Le marquage comme lu est écarté du MVP. Les enrichissements par IA, dont la traduction, figurent au [backlog fonctionnel](BACKLOG.md).
++
++## Avancement de l’objectif MVP
++
++L’objectif MVP est ouvert. Son atteinte requiert des preuves de réussite pour les critères ci-dessus et la livraison de chacune des onze fonctionnalités indispensables. Leur développement et leur livraison restent à établir.
++
++## Source de cadrage
++
++[Résumé de cadrage approuvé](SCOPING-SUMMARY.md)
++
++La revue documentaire a limité le MVP à la collecte directe auprès des auteurs. Le [glossaire](../../GLOSSARY.md) désigne la publication d’origine par « source » et le site ou l’organisation qui la publie par « auteur ». Le filtre décrit dans le résumé s’applique à l’auteur. La collecte via les agrégateurs est reportée au [backlog](BACKLOG.md).
+diff --git a/docs/docs-project/PROJECT.md b/docs/docs-project/PROJECT.md
+new file mode 100644
+index 0000000..6ebfdc3
+--- /dev/null
++++ b/docs/docs-project/PROJECT.md
+@@ -0,0 +1,25 @@
++# Veillup
++
++*Scroll. Learn. Level up.*
++
++Veillup associe la veille technologique à l’idée de progresser, *Level Up*. L’application aide les développeurs, ingénieurs et passionnés de technologie à découvrir des publications utiles en parcourant un fil vertical conçu d’abord pour le mobile. Chaque écran présente un **veillup**, qui représente une **source**, la publication d’origine. Le site ou l’organisation qui l’a publiée est son **auteur**.
++
++Le premier objectif est de transformer une session de défilement en découverte utile, avec un accès à l’original et la possibilité de retrouver les publications mises de côté. Veillup privilégie une navigation fluide, une présentation sobre et une sélection que chacun peut adapter à sa veille. Le MVP fonctionne sans modèle d’intelligence artificielle.
++
++## Périmètre produit
++
++- [MVP fonctionnel](MVP.md)
++- [Résumé de cadrage approuvé](SCOPING-SUMMARY.md)
++- [Backlog fonctionnel](BACKLOG.md)
++- [Glossaire Veillup](../../GLOSSARY.md)
++
++## Modules fonctionnels
++
++- [Compte](modules/account/MODULE.md)
++- [Fil de veille](modules/feed/MODULE.md)
++- [Personnalisation](modules/personalization/MODULE.md)
++- [Actions sur les publications](modules/publication-actions/MODULE.md)
++- [Collecte](modules/collection/MODULE.md)
++- [Enrichissement](modules/enrichment/MODULE.md)
++- [Suivi de la veille et de l’apprentissage](modules/learning/MODULE.md)
++- [Communauté](modules/community/MODULE.md)
+diff --git a/docs/docs-project/SCOPING-SUMMARY.md b/docs/docs-project/SCOPING-SUMMARY.md
+new file mode 100644
+index 0000000..154d37b
+--- /dev/null
++++ b/docs/docs-project/SCOPING-SUMMARY.md
+@@ -0,0 +1,52 @@
++# Résumé du cadrage fonctionnel du MVP de Veillup
++
++**Résumé soumis à approbation. Couverture fonctionnelle complète pour le périmètre cadré.**
++
++## Objectif et point de départ
++
++Veillup transforme une session de défilement en découverte de publications technologiques utiles. Le MVP `mvp` s’adresse en priorité aux développeurs, ingénieurs et passionnés de technologie. Il propose sur mobile un fil vertical où chaque écran présente un **veillup**, l’unité qui représente une publication d’origine. La personne peut parcourir le fil, conserver un veillup et ouvrir l’original si elle le souhaite. Le temps passé dans l’application ne constitue pas un critère de réussite.
++
++Il s’agit du périmètre initial (`initial_scope`). Toutes les capacités décrites sont nouvelles. Le dépôt ne contient pas de référence fonctionnelle approuvée, de preuve de livraison ni d’affectation de version repérée lors de l’état des lieux. Le brief initial et les réponses aux quatre tours d’entretien sont les sources de ce résumé. Les références aux questions renvoient à l’état local `.scratch/project-scoping/veillup/mvp/state.md`.
++
++## Périmètre et critères observables
++
++| Besoin | Règle établie pendant l’entretien | Critère observable |
++| --- | --- | --- |
++| Accéder et retrouver sa veille | Le compte est obligatoire pour accéder au fil. Création de compte, connexion, déconnexion et récupération de l’accès sont prévues. Le fil est alimenté dès la première connexion et les préférences et favoris sont associés au compte (Q2, Q9, Q23). | Une tentative d’accès au fil sans session demande une connexion. Au premier accès après connexion, la personne trouve un fil alimenté. En se reconnectant au même compte, elle retrouve ses préférences et favoris. |
++| Découvrir des veillups | Le fil vertical présente un veillup par écran et se charge progressivement. Les publications restent en langue d’origine. Un veillup affiche le titre, le nom de la source et la date de publication, ainsi que la description d’origine et l’image lorsqu’elles sont fournies. Le lien d’origine reste accessible (brief, Q8, Q10, Q21, Q25, Q26). | La personne peut parcourir les veillups successifs et identifier leur titre, leur source et leur date. Une publication sans description ou sans image peut apparaître. Une publication privée d’une donnée obligatoire, par exemple la date de publication d’origine, reste hors du fil. |
++| Donner la priorité à la découverte | L’affichage comme veillup principal le rend vu. Les veillups jamais vus et admissibles précèdent les veillups vus auparavant. Dans chaque groupe, les plus récents passent en premier. Un veillup apparaît au plus une fois par parcours (Q4, Q6, Q11, Q18). | Une personne passe au veillup suivant sans ouvrir le lien. Au parcours suivant, les veillups admissibles jamais vus apparaissent d’abord. Celui déjà vu peut réapparaître à leur suite. |
++| Personnaliser la sélection | Veillup gère le catalogue. Le compte peut suivre des thématiques et filtrer par source ou catégorie. Le suivi persiste. Un veillup correspondant à au moins une thématique suivie peut apparaître. Sans suivi de thématique, les publications collectées via les canaux actifs alimentent le fil. Les filtres réduisent la sélection. Le nom utilisé dans le filtre source correspond au nom affiché sur le veillup (brief, Q5, Q13, Q19, Q22, Q26). | Avec IA et Sécurité suivies, une publication qui relève de Sécurité peut apparaître. Un filtre qui ne renvoie aucun résultat est conservé et le fil signale le résultat vide. Un article Cloudflare repéré via Hacker News apparaît et se filtre sous le nom Cloudflare. |
++| Garder ou masquer | Les favoris sont accessibles et le masquage est réversible. Le masquage retire le veillup du fil et préserve le favori existant jusqu’à son retrait volontaire (Q6, Q12, Q15, Q24). | Une personne retrouve dans ses favoris un veillup qu’elle a masqué. Une fois le masquage annulé, les règles ordinaires du fil s’appliquent au veillup. |
++| Ouvrir et partager l’original | Ouverture facultative et partage du lien d’origine (brief, Q6, Q16, Q21). | La personne ouvre l’original depuis son veillup. Le destinataire du lien partagé peut suivre ce lien sans compte Veillup. |
++| Maintenir une collecte utile | Collecte automatique et périodique, normalisation, déduplication, traitement des erreurs et conservation des métadonnées nécessaires. Priorité à RSS, Atom et aux API officielles, dans les limites et conditions des canaux de collecte. Chaque intégration est indépendante. Les articles, billets, annonces techniques et publications de recherche sont admissibles. La sélection initiale couvre l’IA, le développement logiciel et l’infrastructure (brief, Q7, Q20, Q22, Q27). | Une publication provenant de deux collectes ne produit qu’un veillup. Deux publications originales distinctes sur le même sujet restent distinctes. Si un canal devient temporairement indisponible, les veillups déjà collectés restent disponibles et les autres canaux continuent d’alimenter le fil. |
++
++**Réussite du MVP.** Une personne connectée peut découvrir un veillup technique et accéder à son original, retrouver un favori lors d’une autre visite, et personnaliser son fil. Le fil présente d’abord les découvertes admissibles, traite les doublons et continue de fonctionner lorsque l’une des sources devient temporairement indisponible. Tous ces scénarios fonctionnent sans modèle d’intelligence artificielle.
++
++## Exclusions et suites envisagées
++
++- Écartés du MVP — accès anonyme au fil (Q1, Q9) et marquage comme lu (Q6). La notion de veillup vu découle de son affichage dans le fil.
++- Reportés — historique des vues consultable, gestion persistante des sources par compte, flux RSS personnels, discussions et dépôts comme formats de publication à part entière (Q12, Q19, Q20).
++- Évolutions envisagées — traduction, résumés, extraction d’informations, classification et recommandation personnalisées, recherche et déduplication sémantiques, explications et digests. L’IA enrichirait une expérience qui fonctionne déjà sans elle. Les collections personnelles, notifications, statistiques d’apprentissage, suivi de sujets, synchronisation multi-appareils, nouveaux domaines et fonctions communautaires restent des pistes distinctes (brief, Q8 et Q17).
++- Préférences à reprendre en UX — navigation de type TikTok, sobriété inspirée de Linear, source présentée comme le nom d’un compte et date relative pour les publications récentes, par exemple « il y a 3 heures ». L’emplacement du lien d’origine reste ouvert (brief, Q21).
++
++## Dépendances et décisions à reprendre dans les phases suivantes
++
++- Dépendances établies — l’accès au fil dépend du compte et de la sélection initiale de sources. L’ordre du fil dépend de la date de publication et de l’état vu. Le partage et la déduplication s’appuient sur la publication d’origine. Le suivi de thématiques dépend d’un classement des veillups disponible sans IA.
++- Hypothèse de livraison — des sources appropriées fournissent des publications dans les trois domaines retenus via leurs flux ou API autorisés. Les noms cités dans le brief restent des candidats. L’existence, les métadonnées, les limites et les conditions d’usage de ces accès sont à vérifier avant de choisir les intégrations initiales (Q27).
++- Choix à reprendre — modalités de connexion et de récupération d’accès, modalités de classement et de collecte, rendu du fil et du lien d’origine. Les versions et modalités de livraison restent à déterminer dans la phase de planification.
++
++## Vocabulaire
++
++Le glossaire proposé pour le contexte produit est `GLOSSARY.md` à la racine. Termes convenus pendant l’entretien, à promouvoir avec le manifeste documentaire approuvé.
++
++| Terme | Sens convenu | Provenance |
++| --- | --- | --- |
++| Veillup | Unité du fil qui représente une publication d’origine. | Q10 |
++| Publication d’origine | Publication externe représentée dans le fil et prise comme référence pour la déduplication et le partage. | Q7, Q16 |
++| Source | Site ou organisation qui a publié l’original, utilisé pour l’attribution et les filtres. | Q21, Q26 |
++| Canal de collecte | Moyen d’obtenir l’entrée de publication ou le lien vers l’original. Un service qui relaie un article peut jouer ce rôle. | Q20, Q26 |
++| Thématique | Catégorie dont le suivi influence durablement la sélection du fil. | Q5, Q13 |
++| Favori | Veillup mis de côté volontairement par la personne. | Q6, Q15 |
++| Veillup vu | Veillup qui a été affiché comme élément principal du fil pour la personne. | Q11, Q18 |
++
++Le terme « lu » correspond au marquage écarté du MVP. Le suivi de sujets reste une piste dont le sens sera précisé si elle fait l’objet d’un cadrage.
+diff --git a/GLOSSARY.md b/GLOSSARY.md
+new file mode 100644
+index 0000000..3d32c5c
+--- /dev/null
++++ b/GLOSSARY.md
+@@ -0,0 +1,31 @@
++# Veillup
++
++Veillup permet de découvrir des publications technologiques dans un fil personnalisé.
++
++## Language
++
++**Veillup**:
++*FR* — veillup.
++Unité du fil qui représente une source.
++_Avoid_: Up, contenu (comme nom de l’unité)
++
++**Source**:
++*FR* — source.
++Publication d’origine présentée par un veillup. Elle sert de référence pour l’ouverture, le partage et la déduplication.
++
++**Author**:
++*FR* — auteur.
++Site ou organisation qui publie la source. Son nom apparaît sur le veillup et sert au filtrage.
++
++**Topic**:
++*FR* — Catégorie.
++Catégorie dont le suivi influence durablement la sélection du fil.
++
++**Favorite**:
++*FR* — favori.
++Veillup mis de côté volontairement par la personne.
++
++**Seen Veillup**:
++*FR* — veillup vu.
++Veillup qui a été affiché comme élément principal du fil pour la personne.
++_Avoid_: Lu, consulté
