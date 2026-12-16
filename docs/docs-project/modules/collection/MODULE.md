@@ -6,7 +6,7 @@ Alimenter le fil avec des publications admissibles, identifiées et dédupliqué
 
 ## Périmètre
 
-Le MVP comprend le catalogue des auteurs géré par Veillup et la collecte périodique des sources directement auprès de ces auteurs. Chaque intégration peut fonctionner indépendamment.
+Le MVP comprend le catalogue des auteurs géré par Veillup et la collecte périodique des sources directement auprès de ces auteurs. Chaque intégration peut fonctionner indépendamment. Le texte original et ses chapitres peuvent alimenter la lecture intégrée lorsque l’auteur fournit le texte et en autorise l’affichage.
 
 ## Fonctionnalités
 

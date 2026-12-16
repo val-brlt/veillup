@@ -11,6 +11,7 @@ Permettre à une personne connectée de découvrir des publications technologiqu
 ## Objectifs et critères de réussite
 
 - Dès la première connexion, une personne peut parcourir des veillups, identifier leur auteur et accéder à leur source si elle le souhaite.
+- Une personne peut lire l’article dans le veillup lorsque l’auteur fournit le texte original et en autorise l’affichage. Le fil présente le texte par chapitre lorsque la source est structurée en chapitres.
 - Le fil place les veillups admissibles jamais vus en premier. La personne peut adapter sa sélection et retrouve ses thématiques et favoris en se reconnectant au même compte.
 - La collecte couvre l’IA, le développement logiciel et l’infrastructure. Veillup récupère les sources directement auprès de leurs auteurs. Une source collectée plusieurs fois donne un seul veillup, et le fil reste utilisable si un flux ou une API est temporairement indisponible.
 
@@ -33,6 +34,7 @@ Permettre à une personne connectée de découvrir des publications technologiqu
 - Le compte permet l’accès au fil et la continuité des préférences. La sélection initiale dépend de flux et d’API d’auteurs compatibles avec les exigences de couverture, de métadonnées et d’usage. Voir [FEAT-001 — Créer un compte et accéder à Veillup](modules/account/access-account.md) et [FEAT-009 — Gérer le catalogue des auteurs](modules/collection/manage-collection-catalog.md).
 - La date de publication, l’état vu et le classement par thématique alimentent la sélection et l’ordre du fil. Voir [FEAT-003 — Donner la priorité aux veillups jamais vus](modules/feed/prioritize-unseen.md) et [FEAT-004 — Suivre des thématiques](modules/personalization/follow-topics.md).
 - Le lien de la source sert à l’ouverture, au partage et à la déduplication. Voir [FEAT-006 — Ouvrir et partager la source](modules/publication-actions/open-and-share.md) et [FEAT-011 — Dédupliquer les sources](modules/collection/deduplicate-publications.md).
+- La lecture intégrée dépend du texte et des chapitres que l’auteur fournit et autorise Veillup à afficher. Le lien vers la source reste accessible depuis le veillup. Voir [FEAT-002 — Parcourir le fil de veillups](modules/feed/browse-feed.md) et [FEAT-010 — Collecter et normaliser les sources](modules/collection/collect-publications.md).
 - Les modalités de connexion, de classement et de collecte restent à définir. La composition des veillups, le format des dates récentes et l’emplacement du lien d’origine seront examinés en UX.
 
 ## Limites et exclusions

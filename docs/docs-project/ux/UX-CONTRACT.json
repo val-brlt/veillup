@@ -1,0 +1,1363 @@
+{
+  "schemaVersion": 2,
+  "version": "mvp",
+  "status": "approved",
+  "scope": "MVP.md",
+  "flows": [
+    {
+      "id": "FLOW-001",
+      "name": "Accéder à sa veille",
+      "featureIds": [
+        "FEAT-001",
+        "FEAT-009"
+      ],
+      "screenIds": [
+        "SCREEN-001",
+        "SCREEN-002",
+        "SCREEN-003",
+        "SCREEN-004",
+        "SCREEN-007"
+      ],
+      "steps": [
+        {
+          "screenId": "SCREEN-002",
+          "action": "Créer un compte",
+          "result": "Le nouveau compte ouvre le fil alimenté par la sélection initiale."
+        },
+        {
+          "screenId": "SCREEN-001",
+          "action": "Se connecter au même compte",
+          "result": "Les thématiques et les favoris du compte sont retrouvés."
+        },
+        {
+          "screenId": "SCREEN-003",
+          "action": "Récupérer l’accès",
+          "result": "La personne retrouve l’accès au même compte."
+        },
+        {
+          "screenId": "SCREEN-007",
+          "action": "Se déconnecter",
+          "result": "La session ferme et un nouvel accès au fil demande une connexion."
+        },
+        {
+          "screenId": "SCREEN-004",
+          "action": "Ouvrir le fil après la première connexion",
+          "result": "Des veillups issus des auteurs actifs sont disponibles dès le premier accès."
+        }
+      ],
+      "alternatives": [
+        "Une connexion non aboutie affiche une information et permet de réessayer. La galerie simule le mécanisme de récupération."
+      ]
+    },
+    {
+      "id": "FLOW-002",
+      "name": "Découvrir, lire et ouvrir les sources",
+      "featureIds": [
+        "FEAT-002",
+        "FEAT-003",
+        "FEAT-006",
+        "FEAT-009",
+        "FEAT-010",
+        "FEAT-011"
+      ],
+      "screenIds": [
+        "SCREEN-004"
+      ],
+      "steps": [
+        {
+          "screenId": "SCREEN-004",
+          "action": "Parcourir verticalement le fil",
+          "result": "Chaque écran présente un veillup. La suite se charge quand des résultats restent disponibles."
+        },
+        {
+          "screenId": "SCREEN-004",
+          "action": "Reprendre un parcours",
+          "result": "Les veillups admissibles jamais vus passent d’abord. Chaque groupe est classé de la date de publication la plus récente à la plus ancienne."
+        },
+        {
+          "screenId": "SCREEN-004",
+          "action": "Changer de page dans un veillup par glissement ou par les points",
+          "result": "Le carrousel affiche la présentation puis les chapitres d’origine disponibles et autorisés dans leur ordre."
+        },
+        {
+          "screenId": "SCREEN-004",
+          "action": "Ouvrir ou partager la source",
+          "result": "Le lien mène à la publication d’origine, accessible au destinataire sans compte Veillup."
+        }
+      ],
+      "alternatives": [
+        "Avec du texte disponible sans chapitres, la page « Article » permet la lecture. En l’absence de texte intégré, le lien vers la source reste accessible.",
+        "Une image ou une description peut manquer. Une donnée obligatoire manquante exclut la publication.",
+        "Quand une collecte devient temporairement indisponible, les veillups disponibles restent consultables. Des entrées qui pointent vers la même source ne donnent qu’un veillup."
+      ]
+    },
+    {
+      "id": "FLOW-003",
+      "name": "Suivre des thématiques et filtrer le fil",
+      "featureIds": [
+        "FEAT-004",
+        "FEAT-005"
+      ],
+      "screenIds": [
+        "SCREEN-004",
+        "SCREEN-005",
+        "SCREEN-007",
+        "SCREEN-008"
+      ],
+      "steps": [
+        {
+          "screenId": "SCREEN-007",
+          "action": "Ouvrir « Thématiques suivies » depuis le compte",
+          "result": "La personne accède aux thématiques suivies de son compte."
+        },
+        {
+          "screenId": "SCREEN-008",
+          "action": "Enregistrer des thématiques",
+          "result": "Les choix restent associés au compte. Le fil retient les veillups associés à au moins un choix."
+        },
+        {
+          "screenId": "SCREEN-005",
+          "action": "Appliquer un filtre Auteur ou Catégorie",
+          "result": "Le filtre réduit la sélection courante. L’auteur a le même nom dans le filtre et sur le veillup."
+        },
+        {
+          "screenId": "SCREEN-004",
+          "action": "Consulter un résultat vide",
+          "result": "Les filtres actifs restent indiqués et peuvent être modifiés ou effacés."
+        }
+      ],
+      "alternatives": [
+        "Sans thématique suivie, la sélection part du catalogue actif."
+      ]
+    },
+    {
+      "id": "FLOW-004",
+      "name": "Conserver, masquer et rétablir",
+      "featureIds": [
+        "FEAT-007",
+        "FEAT-008"
+      ],
+      "screenIds": [
+        "SCREEN-004",
+        "SCREEN-006",
+        "SCREEN-007",
+        "SCREEN-009"
+      ],
+      "steps": [
+        {
+          "screenId": "SCREEN-004",
+          "action": "Ajouter un veillup aux favoris",
+          "result": "Le favori est rattaché au compte."
+        },
+        {
+          "screenId": "SCREEN-004",
+          "action": "Choisir « Masquer ce veillup » dans Plus",
+          "result": "Le veillup disparaît du fil. Un favori existant reste accessible."
+        },
+        {
+          "screenId": "SCREEN-006",
+          "action": "Retrouver ou retirer un favori",
+          "result": "La liste conserve le favori jusqu’à son retrait volontaire."
+        },
+        {
+          "screenId": "SCREEN-007",
+          "action": "Ouvrir « Veillups masqués »",
+          "result": "La personne accède aux veillups masqués depuis le compte."
+        },
+        {
+          "screenId": "SCREEN-009",
+          "action": "Rétablir un veillup",
+          "result": "Le veillup redevient admissible suivant les règles courantes du fil."
+        }
+      ],
+      "alternatives": [
+        "Le retour d’action propose aussi « Rétablir » après un masquage."
+      ]
+    }
+  ],
+  "screens": [
+    {
+      "id": "SCREEN-001",
+      "name": "Connexion",
+      "featureIds": [
+        "FEAT-001"
+      ],
+      "flowIds": [
+        "FLOW-001"
+      ],
+      "change": "new",
+      "mockup": "mockups/index.html#SCREEN-001",
+      "states": [
+        "formulaire",
+        "erreur de connexion",
+        "accès récupéré",
+        "connexion réussie"
+      ],
+      "interactions": [
+        {
+          "id": "ACT-002",
+          "trigger": "Se connecter au même compte",
+          "result": "Le fil s’ouvre et le compte retrouve ses thématiques et ses favoris."
+        }
+      ],
+      "accessibilityNotes": [
+        "Les champs ont des libellés, un focus visible et un retour en cas d’erreur."
+      ]
+    },
+    {
+      "id": "SCREEN-002",
+      "name": "Création du compte",
+      "featureIds": [
+        "FEAT-001"
+      ],
+      "flowIds": [
+        "FLOW-001"
+      ],
+      "change": "new",
+      "mockup": "mockups/index.html#SCREEN-002",
+      "states": [
+        "formulaire",
+        "champs invalides",
+        "compte créé"
+      ],
+      "interactions": [
+        {
+          "id": "ACT-001",
+          "trigger": "Créer un compte",
+          "result": "La personne ouvre un fil alimenté dès le premier accès."
+        }
+      ],
+      "accessibilityNotes": [
+        "Les informations de saisie et le résultat sont disponibles sous forme de texte."
+      ]
+    },
+    {
+      "id": "SCREEN-003",
+      "name": "Récupération d’accès",
+      "featureIds": [
+        "FEAT-001"
+      ],
+      "flowIds": [
+        "FLOW-001"
+      ],
+      "change": "new",
+      "mockup": "mockups/index.html#SCREEN-003",
+      "states": [
+        "demande de récupération",
+        "suite de récupération",
+        "retour à la connexion"
+      ],
+      "interactions": [
+        {
+          "id": "ACT-004",
+          "trigger": "Demander puis terminer la récupération",
+          "result": "La personne peut se reconnecter au même compte et retrouver ses réglages."
+        }
+      ],
+      "accessibilityNotes": [
+        "La progression et le retour sont indiqués en texte. Le formulaire de récupération de la galerie est illustratif."
+      ]
+    },
+    {
+      "id": "SCREEN-004",
+      "name": "Fil de veille et carrousel",
+      "featureIds": [
+        "FEAT-001",
+        "FEAT-002",
+        "FEAT-003",
+        "FEAT-004",
+        "FEAT-005",
+        "FEAT-006",
+        "FEAT-007",
+        "FEAT-008",
+        "FEAT-009",
+        "FEAT-010",
+        "FEAT-011"
+      ],
+      "flowIds": [
+        "FLOW-001",
+        "FLOW-002",
+        "FLOW-003",
+        "FLOW-004"
+      ],
+      "change": "new",
+      "mockup": "mockups/index.html#SCREEN-004",
+      "states": [
+        "fil alimenté",
+        "couverture avec ou sans image et description",
+        "couverture avec carrousel",
+        "page de chapitre",
+        "page Article sans chapitres",
+        "texte intégré indisponible",
+        "suite en chargement",
+        "fin du parcours",
+        "fil vide ou filtres sans résultat",
+        "erreur de chargement",
+        "collecte partielle",
+        "favori actif",
+        "retour de masquage"
+      ],
+      "interactions": [
+        {
+          "id": "ACT-005",
+          "trigger": "Défiler verticalement ou avancer au clavier",
+          "result": "Le fil affiche un veillup à la fois, sans répétition sur un parcours, et charge la suite disponible. L’affichage principal rend le veillup vu."
+        },
+        {
+          "id": "ACT-006",
+          "trigger": "Glisser horizontalement ou activer un point du carrousel",
+          "result": "La personne change de page dans le même veillup. Le compteur et le point actif indiquent la position."
+        },
+        {
+          "id": "ACT-007",
+          "trigger": "Défiler dans un chapitre long",
+          "result": "Le texte défile dans sa zone de lecture entre le compteur et les points. Les commandes de page restent accessibles."
+        },
+        {
+          "id": "ACT-008",
+          "trigger": "Activer « Ouvrir la source »",
+          "result": "Le lien discret ouvre la publication représentée par le veillup."
+        },
+        {
+          "id": "ACT-009",
+          "trigger": "Partager la source",
+          "result": "Le partage utilise le même lien que l’ouverture. Le destinataire accède à la source sans compte Veillup."
+        },
+        {
+          "id": "ACT-010",
+          "trigger": "Réessayer après une erreur de chargement",
+          "result": "La personne peut reprendre le chargement de la suite. Les veillups déjà collectés restent disponibles en cas d’incident de collecte."
+        },
+        {
+          "id": "ACT-014",
+          "trigger": "Activer Favori",
+          "result": "Le veillup rejoint les favoris du compte. L’état actif est visible et annoncé."
+        },
+        {
+          "id": "ACT-016",
+          "trigger": "Choisir « Masquer ce veillup » dans Plus",
+          "result": "Le veillup est retiré du fil, son favori est préservé et le retour d’action permet de le rétablir."
+        }
+      ],
+      "accessibilityNotes": [
+        "Les icônes ont des noms accessibles. Les points sont actionnables au clavier et exposent le point actif.",
+        "La zone de lecture et les commandes de page sont séparées. La navigation interne garde un focus visible et respecte la préférence de réduction des animations.",
+        "Le texte de la source conserve sa langue et l’image présente un texte de remplacement utile si nécessaire."
+      ]
+    },
+    {
+      "id": "SCREEN-005",
+      "name": "Filtres du fil",
+      "featureIds": [
+        "FEAT-005"
+      ],
+      "flowIds": [
+        "FLOW-003"
+      ],
+      "change": "new",
+      "mockup": "mockups/index.html#SCREEN-005",
+      "states": [
+        "aucun filtre",
+        "critères sélectionnés",
+        "sélection sans résultat"
+      ],
+      "interactions": [
+        {
+          "id": "ACT-012",
+          "trigger": "Appliquer un auteur et une catégorie",
+          "result": "Les critères choisis réduisent la sélection courante."
+        },
+        {
+          "id": "ACT-013",
+          "trigger": "Revenir aux filtres après un résultat vide",
+          "result": "Les critères restent sélectionnés et peuvent être modifiés ou effacés."
+        }
+      ],
+      "accessibilityNotes": [
+        "Auteur et Catégorie ont des libellés explicites. Le résultat vide laisse un chemin vers les filtres."
+      ]
+    },
+    {
+      "id": "SCREEN-006",
+      "name": "Favoris",
+      "featureIds": [
+        "FEAT-007",
+        "FEAT-008"
+      ],
+      "flowIds": [
+        "FLOW-004"
+      ],
+      "change": "new",
+      "mockup": "mockups/index.html#SCREEN-006",
+      "states": [
+        "liste vide",
+        "liste de favoris",
+        "favori masqué du fil",
+        "favori retiré"
+      ],
+      "interactions": [
+        {
+          "id": "ACT-015",
+          "trigger": "Retirer un veillup depuis les favoris",
+          "result": "Le veillup disparaît des favoris et l’état du bouton dans le fil est mis à jour."
+        }
+      ],
+      "accessibilityNotes": [
+        "Le lien vers la source reste identifiable. Le retrait a un libellé et un retour d’action."
+      ]
+    },
+    {
+      "id": "SCREEN-007",
+      "name": "Compte",
+      "featureIds": [
+        "FEAT-001",
+        "FEAT-004",
+        "FEAT-008"
+      ],
+      "flowIds": [
+        "FLOW-001",
+        "FLOW-003",
+        "FLOW-004"
+      ],
+      "change": "new",
+      "mockup": "mockups/index.html#SCREEN-007",
+      "states": [
+        "compte connecté",
+        "accès aux thématiques et veillups masqués",
+        "déconnexion"
+      ],
+      "interactions": [
+        {
+          "id": "ACT-003",
+          "trigger": "Se déconnecter",
+          "result": "La personne quitte sa session. Le fil demande une connexion lors d’un nouvel accès."
+        }
+      ],
+      "accessibilityNotes": [
+        "Les entrées de réglage et la déconnexion sont nommées."
+      ]
+    },
+    {
+      "id": "SCREEN-008",
+      "name": "Thématiques suivies",
+      "featureIds": [
+        "FEAT-004"
+      ],
+      "flowIds": [
+        "FLOW-003"
+      ],
+      "change": "new",
+      "mockup": "mockups/index.html#SCREEN-008",
+      "states": [
+        "aucune thématique suivie",
+        "thématiques sélectionnées",
+        "choix enregistrés"
+      ],
+      "interactions": [
+        {
+          "id": "ACT-011",
+          "trigger": "Enregistrer une sélection de thématiques",
+          "result": "Le compte conserve les choix et le fil inclut les veillups correspondant à au moins une thématique choisie."
+        }
+      ],
+      "accessibilityNotes": [
+        "Les cases sont libellées et la confirmation de l’enregistrement est annoncée."
+      ]
+    },
+    {
+      "id": "SCREEN-009",
+      "name": "Veillups masqués",
+      "featureIds": [
+        "FEAT-008"
+      ],
+      "flowIds": [
+        "FLOW-004"
+      ],
+      "change": "new",
+      "mockup": "mockups/index.html#SCREEN-009",
+      "states": [
+        "liste de veillups masqués",
+        "liste vide",
+        "veillup rétabli"
+      ],
+      "interactions": [
+        {
+          "id": "ACT-017",
+          "trigger": "Rétablir un veillup masqué",
+          "result": "Le veillup quitte la liste des masqués et peut réapparaître suivant les règles de sélection et d’ordre."
+        }
+      ],
+      "accessibilityNotes": [
+        "Le rétablissement est identifié par un libellé textuel et son résultat est annoncé."
+      ]
+    }
+  ],
+  "featureCoverage": [
+    {
+      "featureId": "FEAT-001",
+      "coverage": "covered",
+      "screenIds": [
+        "SCREEN-001",
+        "SCREEN-002",
+        "SCREEN-003",
+        "SCREEN-004",
+        "SCREEN-007"
+      ],
+      "flowIds": [
+        "FLOW-001"
+      ]
+    },
+    {
+      "featureId": "FEAT-002",
+      "coverage": "covered",
+      "screenIds": [
+        "SCREEN-004"
+      ],
+      "flowIds": [
+        "FLOW-002"
+      ]
+    },
+    {
+      "featureId": "FEAT-003",
+      "coverage": "covered",
+      "screenIds": [
+        "SCREEN-004"
+      ],
+      "flowIds": [
+        "FLOW-002"
+      ]
+    },
+    {
+      "featureId": "FEAT-004",
+      "coverage": "covered",
+      "screenIds": [
+        "SCREEN-004",
+        "SCREEN-007",
+        "SCREEN-008"
+      ],
+      "flowIds": [
+        "FLOW-003"
+      ]
+    },
+    {
+      "featureId": "FEAT-005",
+      "coverage": "covered",
+      "screenIds": [
+        "SCREEN-004",
+        "SCREEN-005"
+      ],
+      "flowIds": [
+        "FLOW-003"
+      ]
+    },
+    {
+      "featureId": "FEAT-006",
+      "coverage": "covered",
+      "screenIds": [
+        "SCREEN-004"
+      ],
+      "flowIds": [
+        "FLOW-002"
+      ]
+    },
+    {
+      "featureId": "FEAT-007",
+      "coverage": "covered",
+      "screenIds": [
+        "SCREEN-004",
+        "SCREEN-006"
+      ],
+      "flowIds": [
+        "FLOW-004"
+      ]
+    },
+    {
+      "featureId": "FEAT-008",
+      "coverage": "covered",
+      "screenIds": [
+        "SCREEN-004",
+        "SCREEN-006",
+        "SCREEN-007",
+        "SCREEN-009"
+      ],
+      "flowIds": [
+        "FLOW-004"
+      ]
+    },
+    {
+      "featureId": "FEAT-009",
+      "coverage": "covered",
+      "screenIds": [
+        "SCREEN-004"
+      ],
+      "flowIds": [
+        "FLOW-001",
+        "FLOW-002"
+      ]
+    },
+    {
+      "featureId": "FEAT-010",
+      "coverage": "covered",
+      "screenIds": [
+        "SCREEN-004"
+      ],
+      "flowIds": [
+        "FLOW-002"
+      ]
+    },
+    {
+      "featureId": "FEAT-011",
+      "coverage": "covered",
+      "screenIds": [
+        "SCREEN-004"
+      ],
+      "flowIds": [
+        "FLOW-002"
+      ]
+    }
+  ],
+  "delivery": {
+    "scope": {
+      "id": "mvp",
+      "kind": "mvp",
+      "path": "MVP.md",
+      "feature_refs": [
+        "FEAT-001",
+        "FEAT-002",
+        "FEAT-003",
+        "FEAT-004",
+        "FEAT-005",
+        "FEAT-006",
+        "FEAT-007",
+        "FEAT-008",
+        "FEAT-009",
+        "FEAT-010",
+        "FEAT-011"
+      ]
+    },
+    "items": [
+      {
+        "ref": "FEAT-001",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Une personne crée son compte, se connecte et trouve un fil déjà alimenté lors de cette première connexion.",
+          "Après déconnexion, une tentative d’accès au fil demande une connexion.",
+          "La personne retrouve ses préférences et ses favoris lorsqu’elle se reconnecte au même compte, y compris si elle a dû récupérer son accès."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FEAT-002",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne peut parcourir plusieurs veillups successifs, puis atteindre la suite du fil lorsqu’il reste des résultats.",
+          "Un veillup présente le titre, le nom de l’auteur et la date. La description d’origine et l’image apparaissent lorsqu’elles sont fournies.",
+          "Une publication peut apparaître avec une description ou une image manquante. Une publication privée d’une donnée obligatoire, par exemple la date de l’original, reste hors du fil.",
+          "Si le texte original et ses chapitres sont disponibles et autorisés, la personne peut avancer et revenir entre la présentation et les chapitres du même veillup. Le défilement vertical du fil permet de passer à un autre veillup.",
+          "Si le texte original est disponible et autorisé mais dépourvu de chapitres, il apparaît sur une page « Article » dédiée.",
+          "Si le texte original est indisponible pour la lecture intégrée, le veillup reste admissible selon les données requises et permet d’ouvrir la source."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FEAT-003",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Quand une personne passe au veillup suivant sans ouvrir le lien d’origine, le veillup qui occupait l’écran principal est considéré comme vu.",
+          "Lors d’un parcours suivant, une publication admissible jamais vue apparaît avant une publication déjà vue, même si cette dernière est plus récente.",
+          "Dans un même parcours, une publication apparaît au plus une fois."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FEAT-004",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Une personne qui suit IA et Sécurité peut retrouver dans son fil un veillup relevant de Sécurité, même si ce veillup ne relève pas aussi de l’IA.",
+          "Lorsqu’aucune thématique n’est suivie, le fil part des sources collectées auprès des auteurs actifs du catalogue.",
+          "La personne retrouve les thématiques suivies en se reconnectant au même compte."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FEAT-005",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Un article admis dans le fil et récupéré depuis un flux de Cloudflare affiche Cloudflare comme auteur et se retrouve sous ce nom dans le filtre.",
+          "Si le fil tient déjà compte des thématiques suivies, appliquer un filtre réduit cette sélection.",
+          "Quand un filtre donne une sélection vide, il reste actif et Veillup signale le résultat vide."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FEAT-006",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne peut ouvrir la source depuis son veillup.",
+          "Le destinataire du lien partagé peut suivre le lien de la source sans compte Veillup."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FEAT-007",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Après avoir ajouté un veillup, la personne le retrouve dans ses favoris lorsqu’elle se reconnecte au même compte.",
+          "Si elle masque ce veillup du fil, elle le retrouve toujours dans ses favoris.",
+          "Si elle retire le veillup des favoris, il disparaît de sa liste de favoris."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FEAT-008",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Lorsqu’une personne masque un veillup, il disparaît de son fil.",
+          "Si le veillup masqué était déjà en favori, il reste dans les favoris de cette personne.",
+          "Après annulation du masquage, le veillup peut réapparaître selon les règles de sélection et d’ordre."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FEAT-009",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La sélection initiale active couvre l’IA, le développement logiciel et l’infrastructure.",
+          "Une personne qui se connecte pour la première fois trouve un fil alimenté par cette sélection."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FEAT-010",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Un article, un billet, une annonce technique ou une publication de recherche obtenu directement auprès de son auteur peut être retenu si le nom de l’auteur, le titre, la date de publication et le lien de la source sont disponibles.",
+          "Une publication connue uniquement par un lien relayé par un agrégateur reste hors du fil du MVP.",
+          "Lorsque la description d’origine et l’image sont disponibles, elles peuvent être reprises dans le veillup.",
+          "Une source qui fournit un texte dont l’affichage est autorisé peut alimenter la lecture intégrée. Lorsque la source structure ce texte en chapitres, leurs titres et leur ordre sont disponibles pour le veillup. Une source sans texte autorisé reste admissible si les données requises sont disponibles.",
+          "Lorsqu’un flux ou une API est temporairement indisponible, les veillups déjà collectés restent disponibles et les autres accès actifs continuent d’alimenter le fil."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FEAT-011",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Si deux flux d’un auteur pointent vers le même article d’origine, le fil comporte un seul veillup pour cet article.",
+          "Deux articles originaux distincts consacrés à la même annonce restent deux veillups."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FLOW-001",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le nouveau compte ouvre le fil alimenté par la sélection initiale.",
+          "Les thématiques et les favoris du compte sont retrouvés.",
+          "La personne retrouve l’accès au même compte.",
+          "La session ferme et un nouvel accès au fil demande une connexion.",
+          "Des veillups issus des auteurs actifs sont disponibles dès le premier accès."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FLOW-002",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Chaque écran présente un veillup. La suite se charge quand des résultats restent disponibles.",
+          "Les veillups admissibles jamais vus passent d’abord. Chaque groupe est classé de la date de publication la plus récente à la plus ancienne.",
+          "Le carrousel affiche la présentation puis les chapitres d’origine disponibles et autorisés dans leur ordre.",
+          "Le lien mène à la publication d’origine, accessible au destinataire sans compte Veillup."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FLOW-003",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne accède aux thématiques suivies de son compte.",
+          "Les choix restent associés au compte. Le fil retient les veillups associés à au moins un choix.",
+          "Le filtre réduit la sélection courante. L’auteur a le même nom dans le filtre et sur le veillup.",
+          "Les filtres actifs restent indiqués et peuvent être modifiés ou effacés."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FLOW-004",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le favori est rattaché au compte.",
+          "Le veillup disparaît du fil. Un favori existant reste accessible.",
+          "La liste conserve le favori jusqu’à son retrait volontaire.",
+          "La personne accède aux veillups masqués depuis le compte.",
+          "Le veillup redevient admissible suivant les règles courantes du fil."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "SCREEN-001",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le fil s’ouvre et le compte retrouve ses thématiques et ses favoris."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "SCREEN-002",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne ouvre un fil alimenté dès le premier accès."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "SCREEN-003",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne peut se reconnecter au même compte et retrouver ses réglages."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "SCREEN-004",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le fil affiche un veillup à la fois, sans répétition sur un parcours, et charge la suite disponible. L’affichage principal rend le veillup vu.",
+          "La personne change de page dans le même veillup. Le compteur et le point actif indiquent la position.",
+          "Le texte défile dans sa zone de lecture entre le compteur et les points. Les commandes de page restent accessibles.",
+          "Le lien discret ouvre la publication représentée par le veillup.",
+          "Le partage utilise le même lien que l’ouverture. Le destinataire accède à la source sans compte Veillup.",
+          "La personne peut reprendre le chargement de la suite. Les veillups déjà collectés restent disponibles en cas d’incident de collecte.",
+          "Le veillup rejoint les favoris du compte. L’état actif est visible et annoncé.",
+          "Le veillup est retiré du fil, son favori est préservé et le retour d’action permet de le rétablir."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "SCREEN-005",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Les critères choisis réduisent la sélection courante.",
+          "Les critères restent sélectionnés et peuvent être modifiés ou effacés."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "SCREEN-006",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le veillup disparaît des favoris et l’état du bouton dans le fil est mis à jour."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "SCREEN-007",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne quitte sa session. Le fil demande une connexion lors d’un nouvel accès."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "SCREEN-008",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le compte conserve les choix et le fil inclut les veillups correspondant à au moins une thématique choisie."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "SCREEN-009",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le veillup quitte la liste des masqués et peut réapparaître suivant les règles de sélection et d’ordre."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-002",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le fil s’ouvre et le compte retrouve ses thématiques et ses favoris."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-001",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne ouvre un fil alimenté dès le premier accès."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-004",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne peut se reconnecter au même compte et retrouver ses réglages."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-005",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le fil affiche un veillup à la fois, sans répétition sur un parcours, et charge la suite disponible. L’affichage principal rend le veillup vu."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-006",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne change de page dans le même veillup. Le compteur et le point actif indiquent la position."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-007",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le texte défile dans sa zone de lecture entre le compteur et les points. Les commandes de page restent accessibles."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-008",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le lien discret ouvre la publication représentée par le veillup."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-009",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le partage utilise le même lien que l’ouverture. Le destinataire accède à la source sans compte Veillup."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-010",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne peut reprendre le chargement de la suite. Les veillups déjà collectés restent disponibles en cas d’incident de collecte."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-014",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le veillup rejoint les favoris du compte. L’état actif est visible et annoncé."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-016",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le veillup est retiré du fil, son favori est préservé et le retour d’action permet de le rétablir."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-012",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Les critères choisis réduisent la sélection courante."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-013",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Les critères restent sélectionnés et peuvent être modifiés ou effacés."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-015",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le veillup disparaît des favoris et l’état du bouton dans le fil est mis à jour."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-003",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne quitte sa session. Le fil demande une connexion lors d’un nouvel accès."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-011",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le compte conserve les choix et le fil inclut les veillups correspondant à au moins une thématique choisie."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-017",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le veillup quitte la liste des masqués et peut réapparaître suivant les règles de sélection et d’ordre."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      }
+    ],
+    "releases": [],
+    "dependencies": [
+      {
+        "from_ref": "FEAT-002",
+        "to_ref": "FEAT-001",
+        "kind": "functional",
+        "reason": "L’accès au fil exige un compte connecté.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-002",
+        "to_ref": "FEAT-010",
+        "kind": "functional",
+        "reason": "Le fil affiche les métadonnées et le texte disponibles auprès des auteurs.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-002",
+        "to_ref": "FEAT-011",
+        "kind": "functional",
+        "reason": "Le fil reçoit des veillups uniques par source.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-003",
+        "to_ref": "FEAT-002",
+        "kind": "functional",
+        "reason": "L’affichage du veillup principal établit l’état vu.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-003",
+        "to_ref": "FEAT-001",
+        "kind": "functional",
+        "reason": "L’état vu s’applique au compte.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-004",
+        "to_ref": "FEAT-001",
+        "kind": "functional",
+        "reason": "Les thématiques suivies sont conservées sur le compte.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-005",
+        "to_ref": "FEAT-002",
+        "kind": "functional",
+        "reason": "Le filtre s’applique au fil et reprend le nom d’auteur du veillup.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-006",
+        "to_ref": "FEAT-002",
+        "kind": "functional",
+        "reason": "Le lien de la source est accessible depuis le veillup.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-007",
+        "to_ref": "FEAT-001",
+        "kind": "functional",
+        "reason": "Les favoris sont conservés sur le compte.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-008",
+        "to_ref": "FEAT-002",
+        "kind": "functional",
+        "reason": "Le masquage modifie les candidats du fil courant.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-010",
+        "to_ref": "FEAT-009",
+        "kind": "functional",
+        "reason": "La collecte utilise les accès des auteurs actifs.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-011",
+        "to_ref": "FEAT-010",
+        "kind": "functional",
+        "reason": "La déduplication utilise les liens des sources collectées.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "ACT-001",
+        "to_ref": "FEAT-009",
+        "kind": "ux",
+        "reason": "Le premier accès montre un fil déjà alimenté par la sélection initiale.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "ACT-007",
+        "to_ref": "ACT-006",
+        "kind": "ux",
+        "reason": "La lecture d’un chapitre long est accessible depuis le carrousel.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "ACT-017",
+        "to_ref": "ACT-016",
+        "kind": "ux",
+        "reason": "Le veillup provient d’un masquage préalable.",
+        "status": "confirmed"
+      }
+    ],
+    "milestones": [
+      {
+        "id": "MVP",
+        "kind": "mvp",
+        "criteria": [
+          "Dès la première connexion, une personne peut parcourir des veillups, identifier leur auteur et accéder à leur source si elle le souhaite.",
+          "Une personne peut lire l’article dans le veillup lorsque l’auteur fournit le texte original et en autorise l’affichage. Le fil présente le texte par chapitre lorsque la source est structurée en chapitres.",
+          "Le fil place les veillups admissibles jamais vus en premier. La personne peut adapter sa sélection et retrouve ses thématiques et favoris en se reconnectant au même compte.",
+          "La collecte couvre l’IA, le développement logiciel et l’infrastructure. Veillup récupère les sources directement auprès de leurs auteurs. Une source collectée plusieurs fois donne un seul veillup, et le fil reste utilisable si un flux ou une API est temporairement indisponible.",
+          "Chacune des onze fonctionnalités indispensables est livrée et ses critères de réussite sont étayés."
+        ],
+        "status": "open",
+        "evidence_refs": []
+      }
+    ],
+    "public_contracts": [],
+    "stability_criteria": [],
+    "stability_approval_ref": null
+  },
+  "futureConsiderations": [
+    {
+      "source": "BACKLOG.md",
+      "item": "FEAT-012 · Historique et FEAT-019 · Collections",
+      "navigationImplication": "Envisager un accès depuis la zone des publications conservées, avec des destinations propres si ces besoins sont approuvés."
+    },
+    {
+      "source": "BACKLOG.md",
+      "item": "FEAT-013 · Sélection durable et flux personnels",
+      "navigationImplication": "Les réglages du compte pourront accueillir la gestion personnelle, tandis que les filtres du fil restent ponctuels."
+    },
+    {
+      "source": "BACKLOG.md",
+      "item": "FEAT-014 · Formats additionnels et FEAT-015 · Enrichissements",
+      "navigationImplication": "Le fil pourra accueillir de nouveaux formats et le carrousel des présentations adaptées après validation de leurs parcours."
+    }
+  ]
+}

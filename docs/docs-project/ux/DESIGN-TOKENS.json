@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "tokens": {
+    "color": {
+      "page": "#131522",
+      "shell": "#191b2b",
+      "surface": "#24253a",
+      "surfaceRaised": "#32324a",
+      "ink": "#f6f3ff",
+      "muted": "#d3cee4",
+      "border": "#57536d",
+      "fieldBorder": "#8d87a4",
+      "accent": "#e2d7ff",
+      "accentInk": "#261b40",
+      "focus": "#e8deff",
+      "error": "#ffd1de",
+      "coverIndigo": "#292443",
+      "coverBlue": "#1b3140",
+      "coverViolet": "#342741",
+      "scrim": "#171425"
+    },
+    "typography": {
+      "body": "\"Segoe UI\", system-ui, sans-serif",
+      "title": "\"Segoe UI Variable Display\", \"Segoe UI\", system-ui, sans-serif"
+    },
+    "spacing": {
+      "s1": ".25rem",
+      "s2": ".5rem",
+      "s3": ".75rem",
+      "s4": "1rem",
+      "s5": "1.25rem",
+      "s6": "1.5rem",
+      "s8": "2rem"
+    },
+    "radius": {
+      "corner": ".65rem",
+      "frame": "1.25rem"
+    },
+    "layout": {
+      "target": "2.75rem",
+      "overlayInset": ".75rem",
+      "feedContentTop": "4.5rem",
+      "dotTarget": "1.75rem",
+      "galleryBreakpoint": "48rem"
+    }
+  }
+}

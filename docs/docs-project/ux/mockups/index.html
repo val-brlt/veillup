@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Veillup | Maquettes du MVP</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-feed" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 10h6m-6 4h6"/></symbol>
+    <symbol id="i-save" viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4z"/></symbol>
+    <symbol id="i-account" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V3m-4 4 4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 7h18M6 12h12m-9 5h6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 5h6v6m0-6-9 9m1-8H6a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1v-5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  </svg>
+  <a class="skip-link" href="#app">Aller à la maquette</a>
+  <div class="gallery">
+    <aside class="guide" aria-labelledby="gallery-title">
+      <a class="brand" href="#SCREEN-004">Veillup</a>
+      <h1 id="gallery-title">Maquettes du MVP</h1>
+      <p>Les publications et le compte sont fictifs. Tu peux tester les parcours dans la fenêtre à côté ou au-dessus sur mobile.</p>
+      <ol class="guide-list">
+        <li><a href="#SCREEN-004">Découvrir et lire</a><p>Défile verticalement pour changer de veillup. Pour lire un article dans le fil, glisse horizontalement ou sélectionne un point du carrousel. Les flèches du clavier fonctionnent lorsque le fil a le focus.</p></li>
+        <li><a href="#SCREEN-005">Personnaliser le fil</a><p>Applique un filtre ponctuel ou règle les thématiques suivies depuis le compte.</p></li>
+        <li><a href="#SCREEN-006">Garder et retrouver</a><p>Ajoute un favori. Le menu « Plus » permet de masquer un veillup. Tu peux le rétablir depuis le compte.</p></li>
+        <li><button class="text-button" type="button" data-action="try-account">Tester l’accès au compte</button><p>Déconnecte le compte de démonstration pour tester la connexion ou la récupération.</p></li>
+      </ol>
+      <details class="scenarios">
+        <summary>États de démonstration</summary>
+        <button type="button" class="secondary" data-scenario="empty">Filtres sans résultat</button>
+        <button type="button" class="secondary" data-scenario="error">Erreur de chargement</button>
+        <button type="button" class="secondary" data-scenario="collection">Collecte partielle</button>
+        <button type="button" class="secondary" data-scenario="fresh">Nouveau parcours du fil</button>
+        <p>La collecte partielle utilise les veillups déjà disponibles. Le parcours écarte les sources en double.</p>
+      </details>
+      <p class="revision">Galerie r2 · Plein écran</p>
+    </aside>
+
+    <main class="app" id="app" aria-label="Application de démonstration" tabindex="-1">
+      <section class="view auth" id="SCREEN-001" aria-labelledby="login-title" hidden>
+        <div class="auth-content">
+          <p class="brand">Veillup</p>
+          <h2 id="login-title" tabindex="-1">Se connecter</h2>
+          <form id="login-form">
+            <label>Adresse e-mail<input name="email" type="email" autocomplete="off" required></label>
+            <label>Mot de passe<input name="password" type="password" autocomplete="off" required></label>
+            <p class="form-message" role="status"></p>
+            <button type="submit" class="primary">Se connecter</button>
+          </form>
+          <button type="button" class="secondary demo-fill" data-action="fill-demo">Utiliser le compte de démo</button>
+          <div class="auth-links"><a href="#SCREEN-002">Créer un compte</a><a href="#SCREEN-003">Récupérer l’accès</a></div>
+        </div>
+      </section>
+
+      <section class="view auth" id="SCREEN-002" aria-labelledby="register-title" hidden>
+        <div class="auth-content">
+          <a class="back" href="#SCREEN-001">Retour à la connexion</a>
+          <h2 id="register-title" tabindex="-1">Créer un compte</h2>
+          <p class="muted">Utilise des informations fictives pour essayer la maquette.</p>
+          <form id="register-form">
+            <label>Adresse e-mail<input name="email" type="email" autocomplete="off" required></label>
+            <label>Mot de passe<input name="password" type="password" autocomplete="off" minlength="8" required></label>
+            <p class="form-hint">8 caractères minimum dans cet exemple.</p>
+            <p class="form-message" role="status"></p>
+            <button type="submit" class="primary">Créer mon compte</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="view auth" id="SCREEN-003" aria-labelledby="recovery-title" hidden>
+        <div class="auth-content">
+          <a class="back" href="#SCREEN-001">Retour à la connexion</a>
+          <h2 id="recovery-title" tabindex="-1">Récupérer l’accès</h2>
+          <form id="recovery-form">
+            <label>Adresse e-mail<input name="email" type="email" autocomplete="off" required></label>
+            <p class="form-message" role="status"></p>
+            <button type="submit" class="primary">Demander un lien de récupération</button>
+          </form>
+          <form id="reset-form" hidden>
+            <label>Nouveau mot de passe<input name="password" type="password" autocomplete="off" minlength="8" required></label>
+            <button type="submit" class="primary">Changer le mot de passe</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="view feed-view" id="SCREEN-004" aria-labelledby="feed-title">
+        <h2 class="sr-only" id="feed-title" tabindex="-1">Fil de veille</h2>
+        <header class="feed-bar">
+          <span id="active-filter" class="filter-label" hidden></span>
+          <a class="filter-link" href="#SCREEN-005" aria-label="Filtres du fil" title="Filtres du fil"><svg class="icon" aria-hidden="true"><use href="#i-filter"/></svg></a>
+        </header>
+        <div id="feed" class="feed" role="region" aria-label="Veillups du fil" tabindex="0"></div>
+      </section>
+
+      <section class="view settings" id="SCREEN-005" aria-labelledby="filters-title" hidden>
+        <a class="back" href="#SCREEN-004">Retour au fil</a>
+        <h2 id="filters-title" tabindex="-1">Filtres du fil</h2>
+        <p class="muted">Affiche une partie de ta sélection actuelle.</p>
+        <form id="filter-form">
+          <label>Auteur<select name="author" id="authors"><option value="">Tous les auteurs</option></select></label>
+          <label>Catégorie<select name="category" id="categories"><option value="">Toutes les catégories</option></select></label>
+          <button class="primary" type="submit">Appliquer les filtres</button>
+          <button class="secondary" type="button" data-action="reset-filters">Effacer les filtres</button>
+        </form>
+      </section>
+
+      <section class="view settings" id="SCREEN-006" aria-labelledby="favorites-title" hidden>
+        <h2 id="favorites-title" tabindex="-1">Favoris</h2>
+        <div class="rows" id="favorite-list"></div>
+      </section>
+
+      <section class="view settings" id="SCREEN-007" aria-labelledby="account-title" hidden>
+        <h2 id="account-title" tabindex="-1">Compte</h2>
+        <p class="account-email" id="account-email"></p>
+        <ul class="account-links">
+          <li><a href="#SCREEN-008">Thématiques suivies<svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a></li>
+          <li><a href="#SCREEN-009">Veillups masqués<svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a></li>
+        </ul>
+        <button type="button" class="secondary sign-out" data-action="sign-out">Se déconnecter</button>
+      </section>
+
+      <section class="view settings" id="SCREEN-008" aria-labelledby="topics-title" hidden>
+        <a class="back" href="#SCREEN-007">Retour au compte</a>
+        <h2 id="topics-title" tabindex="-1">Thématiques suivies</h2>
+        <p class="muted">Le fil inclut les veillups qui correspondent à au moins une thématique choisie. Sans thématique, toutes les catégories peuvent apparaître.</p>
+        <form id="topic-form">
+          <fieldset id="topic-list"><legend class="sr-only">Choisir les thématiques</legend></fieldset>
+          <button class="primary" type="submit">Enregistrer les thématiques</button>
+        </form>
+      </section>
+
+      <section class="view settings" id="SCREEN-009" aria-labelledby="hidden-title" hidden>
+        <a class="back" href="#SCREEN-007">Retour au compte</a>
+        <h2 id="hidden-title" tabindex="-1">Veillups masqués</h2>
+        <div class="rows" id="hidden-list"></div>
+      </section>
+
+      <div class="notice-wrap">
+        <div id="notice" class="notice" hidden><span id="notice-text" role="status"></span><button type="button" class="text-button" id="notice-undo" hidden>Rétablir</button><button type="button" class="icon-button" id="notice-close" aria-label="Fermer le message" hidden><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+      </div>
+      <nav class="tabs" aria-label="Navigation principale">
+        <a href="#SCREEN-004" data-tab="feed"><svg class="icon" aria-hidden="true"><use href="#i-feed"/></svg><span>Fil</span></a>
+        <a href="#SCREEN-006" data-tab="favorites"><svg class="icon" aria-hidden="true"><use href="#i-save"/></svg><span>Favoris</span></a>
+        <a href="#SCREEN-007" data-tab="account"><svg class="icon" aria-hidden="true"><use href="#i-account"/></svg><span>Compte</span></a>
+      </nav>
+
+      <dialog id="action-dialog" aria-labelledby="dialog-title">
+        <div class="dialog-head">
+          <h2 id="dialog-title"></h2>
+          <form method="dialog"><button class="icon-button" aria-label="Fermer"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></form>
+        </div>
+        <div id="dialog-body"></div>
+      </dialog>
+    </main>
+  </div>
+</body>
+</html>

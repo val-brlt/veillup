@@ -6,7 +6,7 @@ Permettre de découvrir des publications technologiques en parcourant un fil ver
 
 ## Périmètre
 
-Le MVP présente des veillups et donne la priorité aux publications jamais vues.
+Le MVP présente des veillups et donne la priorité aux publications jamais vues. Lorsque l’auteur fournit le texte original et en autorise l’affichage, la personne peut le lire dans le même veillup. Le défilement vertical change de veillup et le carrousel horizontal parcourt les pages du veillup.
 
 ## Fonctionnalités
 
