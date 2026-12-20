@@ -645,7 +645,9 @@
           "Après déconnexion, une tentative d’accès au fil demande une connexion.",
           "La personne retrouve ses préférences et ses favoris lorsqu’elle se reconnecte au même compte, y compris si elle a dû récupérer son accès."
         ],
-        "planned_versions": [],
+        "planned_versions": [
+          "0.1.0"
+        ],
         "development_status": "unknown",
         "delivery_status": "unknown",
         "delivered_versions": [],
@@ -663,7 +665,9 @@
           "Si le texte original est disponible et autorisé mais dépourvu de chapitres, il apparaît sur une page « Article » dédiée.",
           "Si le texte original est indisponible pour la lecture intégrée, le veillup reste admissible selon les données requises et permet d’ouvrir la source."
         ],
-        "planned_versions": [],
+        "planned_versions": [
+          "0.1.0"
+        ],
         "development_status": "unknown",
         "delivery_status": "unknown",
         "delivered_versions": [],
@@ -722,7 +726,9 @@
           "La personne peut ouvrir la source depuis son veillup.",
           "Le destinataire du lien partagé peut suivre le lien de la source sans compte Veillup."
         ],
-        "planned_versions": [],
+        "planned_versions": [
+          "0.1.0"
+        ],
         "development_status": "unknown",
         "delivery_status": "unknown",
         "delivered_versions": [],
@@ -766,7 +772,9 @@
           "La sélection initiale active couvre l’IA, le développement logiciel et l’infrastructure.",
           "Une personne qui se connecte pour la première fois trouve un fil alimenté par cette sélection."
         ],
-        "planned_versions": [],
+        "planned_versions": [
+          "0.1.0"
+        ],
         "development_status": "unknown",
         "delivery_status": "unknown",
         "delivered_versions": [],
@@ -783,7 +791,9 @@
           "Une source qui fournit un texte dont l’affichage est autorisé peut alimenter la lecture intégrée. Lorsque la source structure ce texte en chapitres, leurs titres et leur ordre sont disponibles pour le veillup. Une source sans texte autorisé reste admissible si les données requises sont disponibles.",
           "Lorsqu’un flux ou une API est temporairement indisponible, les veillups déjà collectés restent disponibles et les autres accès actifs continuent d’alimenter le fil."
         ],
-        "planned_versions": [],
+        "planned_versions": [
+          "0.1.0"
+        ],
         "development_status": "unknown",
         "delivery_status": "unknown",
         "delivered_versions": [],
@@ -797,7 +807,9 @@
           "Si deux flux d’un auteur pointent vers le même article d’origine, le fil comporte un seul veillup pour cet article.",
           "Deux articles originaux distincts consacrés à la même annonce restent deux veillups."
         ],
-        "planned_versions": [],
+        "planned_versions": [
+          "0.1.0"
+        ],
         "development_status": "unknown",
         "delivery_status": "unknown",
         "delivered_versions": [],
@@ -814,7 +826,9 @@
           "La session ferme et un nouvel accès au fil demande une connexion.",
           "Des veillups issus des auteurs actifs sont disponibles dès le premier accès."
         ],
-        "planned_versions": [],
+        "planned_versions": [
+          "0.1.0"
+        ],
         "development_status": "unknown",
         "delivery_status": "unknown",
         "delivered_versions": [],
@@ -830,7 +844,9 @@
           "Le carrousel affiche la présentation puis les chapitres d’origine disponibles et autorisés dans leur ordre.",
           "Le lien mène à la publication d’origine, accessible au destinataire sans compte Veillup."
         ],
-        "planned_versions": [],
+        "planned_versions": [
+          "0.1.0"
+        ],
         "development_status": "unknown",
         "delivery_status": "unknown",
         "delivered_versions": [],
@@ -876,7 +892,9 @@
         "acceptance_criteria": [
           "Le fil s’ouvre et le compte retrouve ses thématiques et ses favoris."
         ],
-        "planned_versions": [],
+        "planned_versions": [
+          "0.1.0"
+        ],
         "development_status": "unknown",
         "delivery_status": "unknown",
         "delivered_versions": [],
@@ -922,7 +940,9 @@
           "Le veillup rejoint les favoris du compte. L’état actif est visible et annoncé.",
           "Le veillup est retiré du fil, son favori est préservé et le retour d’action permet de le rétablir."
         ],
-        "planned_versions": [],
+        "planned_versions": [
+          "0.1.0"
+        ],
         "development_status": "unknown",
         "delivery_status": "unknown",
         "delivered_versions": [],
@@ -1014,7 +1034,9 @@
         "acceptance_criteria": [
           "La personne ouvre un fil alimenté dès le premier accès."
         ],
-        "planned_versions": [],
+        "planned_versions": [
+          "0.1.0"
+        ],
         "development_status": "unknown",
         "delivery_status": "unknown",
         "delivered_versions": [],
@@ -1040,7 +1062,9 @@
         "acceptance_criteria": [
           "Le fil affiche un veillup à la fois, sans répétition sur un parcours, et charge la suite disponible. L’affichage principal rend le veillup vu."
         ],
-        "planned_versions": [],
+        "planned_versions": [
+          "0.1.0"
+        ],
         "development_status": "unknown",
         "delivery_status": "unknown",
         "delivered_versions": [],
@@ -1079,7 +1103,9 @@
         "acceptance_criteria": [
           "Le lien discret ouvre la publication représentée par le veillup."
         ],
-        "planned_versions": [],
+        "planned_versions": [
+          "0.1.0"
+        ],
         "development_status": "unknown",
         "delivery_status": "unknown",
         "delivered_versions": [],
@@ -1105,7 +1131,9 @@
         "acceptance_criteria": [
           "La personne peut reprendre le chargement de la suite. Les veillups déjà collectés restent disponibles en cas d’incident de collecte."
         ],
-        "planned_versions": [],
+        "planned_versions": [
+          "0.1.0"
+        ],
         "development_status": "unknown",
         "delivery_status": "unknown",
         "delivered_versions": [],
@@ -1216,7 +1244,122 @@
         "evidence_refs": []
       }
     ],
-    "releases": [],
+    "releases": [
+      {
+        "version": "0.1.0",
+        "baseline_version": null,
+        "status": "planned",
+        "approval_ref": "Conversation Veillup du 2026-12-20 : « Oui, je valide 0.1.0 et ce périmètre » en réponse à la proposition de première livraison interne.",
+        "evidence_refs": [],
+        "changes": [
+          {
+            "id": "CHANGE-poste",
+            "kind": "other",
+            "compatibility": "compatible",
+            "item_refs": [
+              "FEAT-001",
+              "FEAT-002",
+              "FEAT-010"
+            ],
+            "summary": "Poste Windows prêt pour les vérifications autonomes",
+            "acceptance_criteria": [
+              "Outils compatibles, SDK, émulateur et ADB/Logcat, Maestro, Docker Engine avec Compose et Python utilisables depuis Codex.",
+              "Versions et preuves d'accès consignées avec commandes reproductibles."
+            ],
+            "depends_on": []
+          },
+          {
+            "id": "CHANGE-socle-serveur",
+            "kind": "feature",
+            "compatibility": "compatible",
+            "item_refs": [
+              "FEAT-001",
+              "FEAT-010"
+            ],
+            "summary": "Socle serveur et base de test reproductibles",
+            "acceptance_criteria": [
+              "Fastify et PostgreSQL en environnement isolé, migrations et données synthétiques reproductibles.",
+              "Contrat HTTP exécutable et règles Better Auth vérifiées, dont session, isolation, récupération avec e-mails de test et diagnostics.",
+              "Contrôles serveur automatisables et premiers contrôles CI adaptés aux quotas."
+            ],
+            "depends_on": [
+              "CHANGE-poste"
+            ]
+          },
+          {
+            "id": "CHANGE-socle-android",
+            "kind": "feature",
+            "compatibility": "compatible",
+            "item_refs": [
+              "FEAT-001",
+              "FEAT-002",
+              "SCREEN-001",
+              "SCREEN-004"
+            ],
+            "summary": "Premier client Android connecté et testable",
+            "acceptance_criteria": [
+              "Build de développement Expo installé, API de test atteignable et session sécurisée.",
+              "Scénario Maestro de test, captures, logs et contrôles client reproductibles."
+            ],
+            "depends_on": [
+              "CHANGE-poste",
+              "CHANGE-socle-serveur"
+            ]
+          },
+          {
+            "id": "CHANGE-collecte-initiale",
+            "kind": "feature",
+            "compatibility": "compatible",
+            "item_refs": [
+              "FEAT-009",
+              "FEAT-010",
+              "FEAT-011",
+              "FLOW-002",
+              "ACT-010"
+            ],
+            "summary": "Collecte directe et déduplication sur les premières listes OpenAI et Anthropic",
+            "acceptance_criteria": [
+              "Pour chacune des quatre listes, établir couverture, métadonnées et conditions d'accès et d'affichage ; seuls les accès démontrés autorisés et exploitables sont actifs.",
+              "Les originaux admissibles conservent leurs métadonnées et signaux éditoriaux disponibles avec provenance et identifiant stable.",
+              "Rejeu, collecte concurrente, déduplication, échec isolé et reprise vérifiés, avec résultats de chaque accès documentés."
+            ],
+            "depends_on": [
+              "CHANGE-socle-serveur"
+            ]
+          },
+          {
+            "id": "CHANGE-fil-general",
+            "kind": "feature",
+            "compatibility": "compatible",
+            "item_refs": [
+              "FEAT-001",
+              "FEAT-002",
+              "FEAT-006",
+              "FEAT-009",
+              "FEAT-010",
+              "FEAT-011",
+              "FLOW-001",
+              "FLOW-002",
+              "SCREEN-004",
+              "ACT-001",
+              "ACT-005",
+              "ACT-008",
+              "ACT-010"
+            ],
+            "summary": "Premier parcours général authentifié avec les publications collectées",
+            "acceptance_criteria": [
+              "Retrouver les veillups admissibles sur l'émulateur avec un compte de test, vérifier titre, auteur, date et URL originale et ouvrir la source.",
+              "Parcours vertical et continuation sans répétition sur un parcours, reprise de chargement, collectes partielles et diagnostics démontrés.",
+              "Preuves intégrées et résultats de couverture des quatre listes pour la prochaine décision de classement et de catalogue."
+            ],
+            "depends_on": [
+              "CHANGE-socle-android",
+              "CHANGE-collecte-initiale"
+            ]
+          }
+        ]
+      }
+    ],
     "dependencies": [
       {
         "from_ref": "FEAT-002",

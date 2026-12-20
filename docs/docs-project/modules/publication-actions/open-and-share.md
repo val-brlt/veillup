@@ -3,7 +3,7 @@ id: FEAT-006
 module: publication-actions
 decision_status: approved
 scope: mvp
-planned_versions: []
+planned_versions: [0.1.0]
 development_status: unknown
 delivery_status: unknown
 source: SCOPING-SUMMARY.md

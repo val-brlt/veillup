@@ -1,0 +1,1935 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "role": "functional",
+      "path": "PROJECT.md",
+      "sha256": "4192d72ab5ba3d288183b3a654d26d01f9d4dd9232d45b158334b8c83454de3f"
+    },
+    {
+      "role": "functional",
+      "path": "MVP.md",
+      "sha256": "e702e89f34a1ba02b7ac97d4106e31618cc64d96d365ed693c154554cd04a913"
+    },
+    {
+      "role": "functional",
+      "path": "SCOPING-SUMMARY.md",
+      "sha256": "7ab40787cbd6b1c3434ff9d3d79db3cb376f77ea48653a7f1a0c8a27a56de4c0"
+    },
+    {
+      "role": "functional",
+      "path": "BACKLOG.md",
+      "sha256": "9d5a77c22a9f1932bff811b59c45b6d562fcc5ee44b8f5952569cb2886026e98"
+    },
+    {
+      "role": "functional",
+      "path": "modules/account/access-account.md",
+      "sha256": "56b6b20f58026ac1f3c320c93e5f722dd941eb0942cd966b6891d75bb8dd85b3"
+    },
+    {
+      "role": "functional",
+      "path": "modules/collection/collect-publications.md",
+      "sha256": "8cacf4780ee1ec9a9b2fc6f93ab56dc4ab46ec446481a2c643594cb1f3eacd99"
+    },
+    {
+      "role": "functional",
+      "path": "modules/collection/deduplicate-publications.md",
+      "sha256": "f14c6788ed13a96b44194e5cb2d234faaa142789695c32a525f76cb23f6547fb"
+    },
+    {
+      "role": "functional",
+      "path": "modules/collection/manage-collection-catalog.md",
+      "sha256": "c745d5e5d2f20d15de16b4cc74a2d0d061803ff0dbdf1a147fede4d1037ccdb9"
+    },
+    {
+      "role": "functional",
+      "path": "modules/feed/browse-feed.md",
+      "sha256": "6aadb4c3f83b888b43ab01ca25447f6b6a035501dc103ee9a7874c86e82d1761"
+    },
+    {
+      "role": "functional",
+      "path": "modules/feed/prioritize-unseen.md",
+      "sha256": "63245938977fcca2b70f5da2be220bd8cd6be4a3de8eb55dedaba535f704b433"
+    },
+    {
+      "role": "functional",
+      "path": "modules/personalization/filter-feed.md",
+      "sha256": "45fa9b6c31cb2d6b1cbf5fef3d958c89d44a0e962a803cb25aaa151b8db5ca82"
+    },
+    {
+      "role": "functional",
+      "path": "modules/personalization/follow-topics.md",
+      "sha256": "db4b592a77fdc7aba7e20c8d9e9ae33a9ee1a477a0a8be08467a0af59f27adcb"
+    },
+    {
+      "role": "functional",
+      "path": "modules/publication-actions/hide-and-restore.md",
+      "sha256": "e92ca273fc1180895989c5dc2f9661b9cfe24f55913cd02568ffafdce989d705"
+    },
+    {
+      "role": "functional",
+      "path": "modules/publication-actions/open-and-share.md",
+      "sha256": "59ba15c2e06ee442db53f152dbb9d5395420deeadfc4dd17c7472c39326259d0"
+    },
+    {
+      "role": "functional",
+      "path": "modules/publication-actions/save-favorites.md",
+      "sha256": "885d2456db23e27925c3bc4dc3779d832810f0232b4bc5e4a4a0056bf4516ca8"
+    },
+    {
+      "role": "ux",
+      "path": "ux/DESIGN-GUIDELINES.md",
+      "sha256": "9acc915427b44fa629dbce7287434e211f9655a97da4e3315ead899196493433"
+    },
+    {
+      "role": "ux",
+      "path": "ux/DESIGN-TOKENS.json",
+      "sha256": "11b6bbb4f074f9a41ec2f07ce0a6906380bfe834d6960f7b1c467363b16688eb"
+    },
+    {
+      "role": "ux",
+      "path": "ux/mockups/app.js",
+      "sha256": "5793666f3e642fd62ce04a244cec988181f6beb9fa44bd7cbdea383321f86fae"
+    },
+    {
+      "role": "ux",
+      "path": "ux/mockups/assets/origin.png",
+      "sha256": "affdf89906d3c272bdeb49803b9722c7a7b73ca5dfa4b427c56ddceec81c83c9"
+    },
+    {
+      "role": "ux",
+      "path": "ux/mockups/data.js",
+      "sha256": "baf753dc33e5896d97c096248886cd0f03d7010b5819fb74ae5aba74c5fa2cd8"
+    },
+    {
+      "role": "ux",
+      "path": "ux/mockups/index.html",
+      "sha256": "5f52e4394bfb06db62eec1cc1ed2ddb49f6a9333398fd3a1a12ac576f5f8e536"
+    },
+    {
+      "role": "ux",
+      "path": "ux/mockups/source.html",
+      "sha256": "338025861cd031ec3d4ab965a1ccf45807ac0464285315f9a9a66d2899f92bfd"
+    },
+    {
+      "role": "ux",
+      "path": "ux/mockups/source.js",
+      "sha256": "1828b2449c5f30a19b0aab7c9428d1aeb242833940c84c4c3f347f2a68ecb19e"
+    },
+    {
+      "role": "ux",
+      "path": "ux/mockups/style.css",
+      "sha256": "d2b19a90e8f8fe9b9f7e1dc7cd03d7fc5b59eb0de457f6bf027798d2ffb63a06"
+    },
+    {
+      "role": "ux",
+      "path": "ux/UX-CONTRACT.json",
+      "sha256": "ab32eabf622ff2a6c54b0fdd346cb79cbe2e10e22eaf69913685bd9ec4e0bb45"
+    },
+    {
+      "role": "ux",
+      "path": "ux/UX-SUMMARY.md",
+      "sha256": "70df5e131947fe521021061f777a7573f30cc77e3cc75f888085da7ee949d649"
+    },
+    {
+      "role": "architecture",
+      "path": "architecture/ARCHITECTURE-CONTRACT.json",
+      "sha256": "a7096c0c5721187bdcf638184eb1ab59495293dd2c32d25d733519c47c923ac1"
+    },
+    {
+      "role": "architecture",
+      "path": "architecture/ARCHITECTURE.md",
+      "sha256": "a2ef5738cb70a2450dbdb2d7858fd3ed6cbea62f57e00e2afbefb97e364c7d81"
+    },
+    {
+      "role": "architecture",
+      "path": "architecture/TECHNICAL-DESIGN.md",
+      "sha256": "4ad3e0bb48ea872dcdc6415f9578fb554bb72e5f3d249d6da7da3b91205e199b"
+    }
+  ],
+  "delivery": {
+    "scope": {
+      "id": "mvp",
+      "kind": "mvp",
+      "path": "MVP.md",
+      "feature_refs": [
+        "FEAT-001",
+        "FEAT-002",
+        "FEAT-003",
+        "FEAT-004",
+        "FEAT-005",
+        "FEAT-006",
+        "FEAT-007",
+        "FEAT-008",
+        "FEAT-009",
+        "FEAT-010",
+        "FEAT-011"
+      ]
+    },
+    "items": [
+      {
+        "ref": "FEAT-001",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Une personne crée son compte, se connecte et trouve un fil déjà alimenté lors de cette première connexion.",
+          "Après déconnexion, une tentative d’accès au fil demande une connexion.",
+          "La personne retrouve ses préférences et ses favoris lorsqu’elle se reconnecte au même compte, y compris si elle a dû récupérer son accès."
+        ],
+        "planned_versions": [
+          "0.1.0"
+        ],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FEAT-002",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne peut parcourir plusieurs veillups successifs, puis atteindre la suite du fil lorsqu’il reste des résultats.",
+          "Un veillup présente le titre, le nom de l’auteur et la date. La description d’origine et l’image apparaissent lorsqu’elles sont fournies.",
+          "Une publication peut apparaître avec une description ou une image manquante. Une publication privée d’une donnée obligatoire, par exemple la date de l’original, reste hors du fil.",
+          "Si le texte original et ses chapitres sont disponibles et autorisés, la personne peut avancer et revenir entre la présentation et les chapitres du même veillup. Le défilement vertical du fil permet de passer à un autre veillup.",
+          "Si le texte original est disponible et autorisé mais dépourvu de chapitres, il apparaît sur une page « Article » dédiée.",
+          "Si le texte original est indisponible pour la lecture intégrée, le veillup reste admissible selon les données requises et permet d’ouvrir la source."
+        ],
+        "planned_versions": [
+          "0.1.0"
+        ],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FEAT-003",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Quand une personne passe au veillup suivant sans ouvrir le lien d’origine, le veillup qui occupait l’écran principal est considéré comme vu.",
+          "Lors d’un parcours suivant, une publication admissible jamais vue apparaît avant une publication déjà vue, même si cette dernière est plus récente.",
+          "Dans un même parcours, une publication apparaît au plus une fois."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FEAT-004",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Une personne qui suit IA et Sécurité peut retrouver dans son fil un veillup relevant de Sécurité, même si ce veillup ne relève pas aussi de l’IA.",
+          "Lorsqu’aucune thématique n’est suivie, le fil part des sources collectées auprès des auteurs actifs du catalogue.",
+          "La personne retrouve les thématiques suivies en se reconnectant au même compte."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FEAT-005",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Un article admis dans le fil et récupéré depuis un flux de Cloudflare affiche Cloudflare comme auteur et se retrouve sous ce nom dans le filtre.",
+          "Si le fil tient déjà compte des thématiques suivies, appliquer un filtre réduit cette sélection.",
+          "Quand un filtre donne une sélection vide, il reste actif et Veillup signale le résultat vide."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FEAT-006",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne peut ouvrir la source depuis son veillup.",
+          "Le destinataire du lien partagé peut suivre le lien de la source sans compte Veillup."
+        ],
+        "planned_versions": [
+          "0.1.0"
+        ],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FEAT-007",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Après avoir ajouté un veillup, la personne le retrouve dans ses favoris lorsqu’elle se reconnecte au même compte.",
+          "Si elle masque ce veillup du fil, elle le retrouve toujours dans ses favoris.",
+          "Si elle retire le veillup des favoris, il disparaît de sa liste de favoris."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FEAT-008",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Lorsqu’une personne masque un veillup, il disparaît de son fil.",
+          "Si le veillup masqué était déjà en favori, il reste dans les favoris de cette personne.",
+          "Après annulation du masquage, le veillup peut réapparaître selon les règles de sélection et d’ordre."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FEAT-009",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La sélection initiale active couvre l’IA, le développement logiciel et l’infrastructure.",
+          "Une personne qui se connecte pour la première fois trouve un fil alimenté par cette sélection."
+        ],
+        "planned_versions": [
+          "0.1.0"
+        ],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FEAT-010",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Un article, un billet, une annonce technique ou une publication de recherche obtenu directement auprès de son auteur peut être retenu si le nom de l’auteur, le titre, la date de publication et le lien de la source sont disponibles.",
+          "Une publication connue uniquement par un lien relayé par un agrégateur reste hors du fil du MVP.",
+          "Lorsque la description d’origine et l’image sont disponibles, elles peuvent être reprises dans le veillup.",
+          "Une source qui fournit un texte dont l’affichage est autorisé peut alimenter la lecture intégrée. Lorsque la source structure ce texte en chapitres, leurs titres et leur ordre sont disponibles pour le veillup. Une source sans texte autorisé reste admissible si les données requises sont disponibles.",
+          "Lorsqu’un flux ou une API est temporairement indisponible, les veillups déjà collectés restent disponibles et les autres accès actifs continuent d’alimenter le fil."
+        ],
+        "planned_versions": [
+          "0.1.0"
+        ],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FEAT-011",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Si deux flux d’un auteur pointent vers le même article d’origine, le fil comporte un seul veillup pour cet article.",
+          "Deux articles originaux distincts consacrés à la même annonce restent deux veillups."
+        ],
+        "planned_versions": [
+          "0.1.0"
+        ],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FLOW-001",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le nouveau compte ouvre le fil alimenté par la sélection initiale.",
+          "Les thématiques et les favoris du compte sont retrouvés.",
+          "La personne retrouve l’accès au même compte.",
+          "La session ferme et un nouvel accès au fil demande une connexion.",
+          "Des veillups issus des auteurs actifs sont disponibles dès le premier accès."
+        ],
+        "planned_versions": [
+          "0.1.0"
+        ],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FLOW-002",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Chaque écran présente un veillup. La suite se charge quand des résultats restent disponibles.",
+          "Les veillups admissibles jamais vus passent d’abord. Chaque groupe est classé de la date de publication la plus récente à la plus ancienne.",
+          "Le carrousel affiche la présentation puis les chapitres d’origine disponibles et autorisés dans leur ordre.",
+          "Le lien mène à la publication d’origine, accessible au destinataire sans compte Veillup."
+        ],
+        "planned_versions": [
+          "0.1.0"
+        ],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FLOW-003",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne accède aux thématiques suivies de son compte.",
+          "Les choix restent associés au compte. Le fil retient les veillups associés à au moins un choix.",
+          "Le filtre réduit la sélection courante. L’auteur a le même nom dans le filtre et sur le veillup.",
+          "Les filtres actifs restent indiqués et peuvent être modifiés ou effacés."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "FLOW-004",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le favori est rattaché au compte.",
+          "Le veillup disparaît du fil. Un favori existant reste accessible.",
+          "La liste conserve le favori jusqu’à son retrait volontaire.",
+          "La personne accède aux veillups masqués depuis le compte.",
+          "Le veillup redevient admissible suivant les règles courantes du fil."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "SCREEN-001",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le fil s’ouvre et le compte retrouve ses thématiques et ses favoris."
+        ],
+        "planned_versions": [
+          "0.1.0"
+        ],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "SCREEN-002",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne ouvre un fil alimenté dès le premier accès."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "SCREEN-003",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne peut se reconnecter au même compte et retrouver ses réglages."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "SCREEN-004",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le fil affiche un veillup à la fois, sans répétition sur un parcours, et charge la suite disponible. L’affichage principal rend le veillup vu.",
+          "La personne change de page dans le même veillup. Le compteur et le point actif indiquent la position.",
+          "Le texte défile dans sa zone de lecture entre le compteur et les points. Les commandes de page restent accessibles.",
+          "Le lien discret ouvre la publication représentée par le veillup.",
+          "Le partage utilise le même lien que l’ouverture. Le destinataire accède à la source sans compte Veillup.",
+          "La personne peut reprendre le chargement de la suite. Les veillups déjà collectés restent disponibles en cas d’incident de collecte.",
+          "Le veillup rejoint les favoris du compte. L’état actif est visible et annoncé.",
+          "Le veillup est retiré du fil, son favori est préservé et le retour d’action permet de le rétablir."
+        ],
+        "planned_versions": [
+          "0.1.0"
+        ],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "SCREEN-005",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Les critères choisis réduisent la sélection courante.",
+          "Les critères restent sélectionnés et peuvent être modifiés ou effacés."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "SCREEN-006",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le veillup disparaît des favoris et l’état du bouton dans le fil est mis à jour."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "SCREEN-007",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne quitte sa session. Le fil demande une connexion lors d’un nouvel accès."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "SCREEN-008",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le compte conserve les choix et le fil inclut les veillups correspondant à au moins une thématique choisie."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "SCREEN-009",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le veillup quitte la liste des masqués et peut réapparaître suivant les règles de sélection et d’ordre."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-002",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le fil s’ouvre et le compte retrouve ses thématiques et ses favoris."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-001",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne ouvre un fil alimenté dès le premier accès."
+        ],
+        "planned_versions": [
+          "0.1.0"
+        ],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-004",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne peut se reconnecter au même compte et retrouver ses réglages."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-005",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le fil affiche un veillup à la fois, sans répétition sur un parcours, et charge la suite disponible. L’affichage principal rend le veillup vu."
+        ],
+        "planned_versions": [
+          "0.1.0"
+        ],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-006",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne change de page dans le même veillup. Le compteur et le point actif indiquent la position."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-007",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le texte défile dans sa zone de lecture entre le compteur et les points. Les commandes de page restent accessibles."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-008",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le lien discret ouvre la publication représentée par le veillup."
+        ],
+        "planned_versions": [
+          "0.1.0"
+        ],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-009",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le partage utilise le même lien que l’ouverture. Le destinataire accède à la source sans compte Veillup."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-010",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne peut reprendre le chargement de la suite. Les veillups déjà collectés restent disponibles en cas d’incident de collecte."
+        ],
+        "planned_versions": [
+          "0.1.0"
+        ],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-014",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le veillup rejoint les favoris du compte. L’état actif est visible et annoncé."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-016",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le veillup est retiré du fil, son favori est préservé et le retour d’action permet de le rétablir."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-012",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Les critères choisis réduisent la sélection courante."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-013",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Les critères restent sélectionnés et peuvent être modifiés ou effacés."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-015",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le veillup disparaît des favoris et l’état du bouton dans le fil est mis à jour."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-003",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "La personne quitte sa session. Le fil demande une connexion lors d’un nouvel accès."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-011",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le compte conserve les choix et le fil inclut les veillups correspondant à au moins une thématique choisie."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "ACT-017",
+        "scope": "mvp",
+        "decision_status": "approved",
+        "acceptance_criteria": [
+          "Le veillup quitte la liste des masqués et peut réapparaître suivant les règles de sélection et d’ordre."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "MOD-android",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Navigation, présentation, gestes et actions de l’utilisateur, session sécurisée, poursuite du parcours."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "MOD-account",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Identité, session, récupération et autorisation par compte."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "MOD-collection",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Catalogue, accès directs, normalisation, droits de lecture, provenance, déduplication et reprise."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "MOD-personalization",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Catégories, suivi des thématiques et critères ponctuels. Classement et liste initiale ouverts."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "MOD-actions",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Vu, favoris, masquage et rétablissement par compte."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "MOD-feed",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Sélection admissible, ordre de parcours et pagination, représentations de lecture."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "IFACE-auth",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Better Auth, création, connexion, récupération et déconnexion avec identifiant stable du compte."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "IFACE-feed",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Créer un parcours avec critères puis charger ses pages et la lecture autorisée avec une continuation liée au compte."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "IFACE-preferences",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Lire auteurs et catégories disponibles, lire et enregistrer les thématiques suivies. Filtres ponctuels transmis au parcours."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "IFACE-actions",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Déclarer affichage principal vu, définir favori et masquage par état cible, lire favoris et masqués."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "IFACE-collection",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Publications admissibles, identité stable, provenance et métadonnées éditoriales disponibles ; déclenchement de collecte exclusivement dans l’exploitation."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "IFACE-selection",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Fournir critères et associations thématiques du parcours. Thématiques suivies en union et filtres en intersection."
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "DATA-account",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Identifiant stable du compte ; Sessions validées et révocables, récupération à usage unique"
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "DATA-author",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Identité auteur stable et nom cohérent ; Statut d’activation"
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "DATA-access",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Cadence paramétrable, limites et dernier succès par accès ; Conditions d’accès et d’affichage conservées"
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "DATA-veillup",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Identifiant stable par original ; auteur, titre, date originale et lien obligatoires ; Texte et médias optionnels selon droits"
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "DATA-source-alias",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Une URL originale ou équivalence attestée désigne au plus un veillup ; Provenance conservée et rapprochement concurrent sûr"
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "DATA-chapter",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Ordre et titre de chapitre d’origine, contenu uniquement autorisé"
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "DATA-topics",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Associations plusieurs à plusieurs, mode de classement et liste différés"
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "DATA-followed-topics",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Une association par compte-catégorie ; Liste vide signifie catalogue actif"
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "DATA-user-state",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "États indépendants par compte et veillup ; Masquage conserve favori, déclaration vu par affichage principal"
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      },
+      {
+        "ref": "DATA-feed-journey",
+        "scope": "supporting",
+        "decision_status": "proposed",
+        "acceptance_criteria": [
+          "Ordre des identifiants fixé au début, unique par parcours ; Continuation et filtres liés au compte"
+        ],
+        "planned_versions": [],
+        "development_status": "unknown",
+        "delivery_status": "unknown",
+        "delivered_versions": [],
+        "evidence_refs": []
+      }
+    ],
+    "releases": [
+      {
+        "version": "0.1.0",
+        "baseline_version": null,
+        "status": "planned",
+        "approval_ref": "Conversation Veillup du 2026-12-20 : « Oui, je valide 0.1.0 et ce périmètre » en réponse à la proposition de première livraison interne.",
+        "evidence_refs": [],
+        "changes": [
+          {
+            "id": "CHANGE-poste",
+            "kind": "other",
+            "compatibility": "compatible",
+            "item_refs": [
+              "FEAT-001",
+              "FEAT-002",
+              "FEAT-010"
+            ],
+            "summary": "Poste Windows prêt pour les vérifications autonomes",
+            "acceptance_criteria": [
+              "Outils compatibles, SDK, émulateur et ADB/Logcat, Maestro, Docker Engine avec Compose et Python utilisables depuis Codex.",
+              "Versions et preuves d'accès consignées avec commandes reproductibles."
+            ],
+            "depends_on": []
+          },
+          {
+            "id": "CHANGE-socle-serveur",
+            "kind": "feature",
+            "compatibility": "compatible",
+            "item_refs": [
+              "FEAT-001",
+              "FEAT-010"
+            ],
+            "summary": "Socle serveur et base de test reproductibles",
+            "acceptance_criteria": [
+              "Fastify et PostgreSQL en environnement isolé, migrations et données synthétiques reproductibles.",
+              "Contrat HTTP exécutable et règles Better Auth vérifiées, dont session, isolation, récupération avec e-mails de test et diagnostics.",
+              "Contrôles serveur automatisables et premiers contrôles CI adaptés aux quotas."
+            ],
+            "depends_on": [
+              "CHANGE-poste"
+            ]
+          },
+          {
+            "id": "CHANGE-socle-android",
+            "kind": "feature",
+            "compatibility": "compatible",
+            "item_refs": [
+              "FEAT-001",
+              "FEAT-002",
+              "SCREEN-001",
+              "SCREEN-004"
+            ],
+            "summary": "Premier client Android connecté et testable",
+            "acceptance_criteria": [
+              "Build de développement Expo installé, API de test atteignable et session sécurisée.",
+              "Scénario Maestro de test, captures, logs et contrôles client reproductibles."
+            ],
+            "depends_on": [
+              "CHANGE-poste",
+              "CHANGE-socle-serveur"
+            ]
+          },
+          {
+            "id": "CHANGE-collecte-initiale",
+            "kind": "feature",
+            "compatibility": "compatible",
+            "item_refs": [
+              "FEAT-009",
+              "FEAT-010",
+              "FEAT-011",
+              "FLOW-002",
+              "ACT-010"
+            ],
+            "summary": "Collecte directe et déduplication sur les premières listes OpenAI et Anthropic",
+            "acceptance_criteria": [
+              "Pour chacune des quatre listes, établir couverture, métadonnées et conditions d'accès et d'affichage ; seuls les accès démontrés autorisés et exploitables sont actifs.",
+              "Les originaux admissibles conservent leurs métadonnées et signaux éditoriaux disponibles avec provenance et identifiant stable.",
+              "Rejeu, collecte concurrente, déduplication, échec isolé et reprise vérifiés, avec résultats de chaque accès documentés."
+            ],
+            "depends_on": [
+              "CHANGE-socle-serveur"
+            ]
+          },
+          {
+            "id": "CHANGE-fil-general",
+            "kind": "feature",
+            "compatibility": "compatible",
+            "item_refs": [
+              "FEAT-001",
+              "FEAT-002",
+              "FEAT-006",
+              "FEAT-009",
+              "FEAT-010",
+              "FEAT-011",
+              "FLOW-001",
+              "FLOW-002",
+              "SCREEN-004",
+              "ACT-001",
+              "ACT-005",
+              "ACT-008",
+              "ACT-010"
+            ],
+            "summary": "Premier parcours général authentifié avec les publications collectées",
+            "acceptance_criteria": [
+              "Retrouver les veillups admissibles sur l'émulateur avec un compte de test, vérifier titre, auteur, date et URL originale et ouvrir la source.",
+              "Parcours vertical et continuation sans répétition sur un parcours, reprise de chargement, collectes partielles et diagnostics démontrés.",
+              "Preuves intégrées et résultats de couverture des quatre listes pour la prochaine décision de classement et de catalogue."
+            ],
+            "depends_on": [
+              "CHANGE-socle-android",
+              "CHANGE-collecte-initiale"
+            ]
+          }
+        ]
+      }
+    ],
+    "dependencies": [
+      {
+        "from_ref": "FEAT-002",
+        "to_ref": "FEAT-001",
+        "kind": "functional",
+        "reason": "L’accès au fil exige un compte connecté.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-002",
+        "to_ref": "FEAT-010",
+        "kind": "functional",
+        "reason": "Le fil affiche les métadonnées et le texte disponibles auprès des auteurs.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-002",
+        "to_ref": "FEAT-011",
+        "kind": "functional",
+        "reason": "Le fil reçoit des veillups uniques par source.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-003",
+        "to_ref": "FEAT-002",
+        "kind": "functional",
+        "reason": "L’affichage du veillup principal établit l’état vu.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-003",
+        "to_ref": "FEAT-001",
+        "kind": "functional",
+        "reason": "L’état vu s’applique au compte.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-004",
+        "to_ref": "FEAT-001",
+        "kind": "functional",
+        "reason": "Les thématiques suivies sont conservées sur le compte.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-005",
+        "to_ref": "FEAT-002",
+        "kind": "functional",
+        "reason": "Le filtre s’applique au fil et reprend le nom d’auteur du veillup.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-006",
+        "to_ref": "FEAT-002",
+        "kind": "functional",
+        "reason": "Le lien de la source est accessible depuis le veillup.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-007",
+        "to_ref": "FEAT-001",
+        "kind": "functional",
+        "reason": "Les favoris sont conservés sur le compte.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-008",
+        "to_ref": "FEAT-002",
+        "kind": "functional",
+        "reason": "Le masquage modifie les candidats du fil courant.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-010",
+        "to_ref": "FEAT-009",
+        "kind": "functional",
+        "reason": "La collecte utilise les accès des auteurs actifs.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-011",
+        "to_ref": "FEAT-010",
+        "kind": "functional",
+        "reason": "La déduplication utilise les liens des sources collectées.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "ACT-001",
+        "to_ref": "FEAT-009",
+        "kind": "ux",
+        "reason": "Le premier accès montre un fil déjà alimenté par la sélection initiale.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "ACT-007",
+        "to_ref": "ACT-006",
+        "kind": "ux",
+        "reason": "La lecture d’un chapitre long est accessible depuis le carrousel.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "ACT-017",
+        "to_ref": "ACT-016",
+        "kind": "ux",
+        "reason": "Le veillup provient d’un masquage préalable.",
+        "status": "confirmed"
+      },
+      {
+        "from_ref": "FEAT-001",
+        "to_ref": "MOD-android",
+        "kind": "technical",
+        "reason": "Le module MOD-android fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-001",
+        "to_ref": "MOD-account",
+        "kind": "technical",
+        "reason": "Le module MOD-account fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-001",
+        "to_ref": "MOD-feed",
+        "kind": "technical",
+        "reason": "Le module MOD-feed fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-001",
+        "to_ref": "MOD-collection",
+        "kind": "technical",
+        "reason": "Le module MOD-collection fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-002",
+        "to_ref": "MOD-android",
+        "kind": "technical",
+        "reason": "Le module MOD-android fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-002",
+        "to_ref": "MOD-feed",
+        "kind": "technical",
+        "reason": "Le module MOD-feed fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-002",
+        "to_ref": "MOD-collection",
+        "kind": "technical",
+        "reason": "Le module MOD-collection fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-003",
+        "to_ref": "MOD-android",
+        "kind": "technical",
+        "reason": "Le module MOD-android fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-003",
+        "to_ref": "MOD-feed",
+        "kind": "technical",
+        "reason": "Le module MOD-feed fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-003",
+        "to_ref": "MOD-actions",
+        "kind": "technical",
+        "reason": "Le module MOD-actions fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-004",
+        "to_ref": "MOD-android",
+        "kind": "technical",
+        "reason": "Le module MOD-android fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-004",
+        "to_ref": "MOD-account",
+        "kind": "technical",
+        "reason": "Le module MOD-account fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-004",
+        "to_ref": "MOD-personalization",
+        "kind": "technical",
+        "reason": "Le module MOD-personalization fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-004",
+        "to_ref": "MOD-feed",
+        "kind": "technical",
+        "reason": "Le module MOD-feed fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-005",
+        "to_ref": "MOD-android",
+        "kind": "technical",
+        "reason": "Le module MOD-android fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-005",
+        "to_ref": "MOD-personalization",
+        "kind": "technical",
+        "reason": "Le module MOD-personalization fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-005",
+        "to_ref": "MOD-feed",
+        "kind": "technical",
+        "reason": "Le module MOD-feed fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-005",
+        "to_ref": "MOD-collection",
+        "kind": "technical",
+        "reason": "Le module MOD-collection fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-006",
+        "to_ref": "MOD-android",
+        "kind": "technical",
+        "reason": "Le module MOD-android fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-006",
+        "to_ref": "MOD-feed",
+        "kind": "technical",
+        "reason": "Le module MOD-feed fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-006",
+        "to_ref": "MOD-collection",
+        "kind": "technical",
+        "reason": "Le module MOD-collection fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-007",
+        "to_ref": "MOD-android",
+        "kind": "technical",
+        "reason": "Le module MOD-android fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-007",
+        "to_ref": "MOD-account",
+        "kind": "technical",
+        "reason": "Le module MOD-account fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-007",
+        "to_ref": "MOD-actions",
+        "kind": "technical",
+        "reason": "Le module MOD-actions fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-007",
+        "to_ref": "MOD-feed",
+        "kind": "technical",
+        "reason": "Le module MOD-feed fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-008",
+        "to_ref": "MOD-android",
+        "kind": "technical",
+        "reason": "Le module MOD-android fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-008",
+        "to_ref": "MOD-actions",
+        "kind": "technical",
+        "reason": "Le module MOD-actions fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-008",
+        "to_ref": "MOD-feed",
+        "kind": "technical",
+        "reason": "Le module MOD-feed fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-009",
+        "to_ref": "MOD-collection",
+        "kind": "technical",
+        "reason": "Le module MOD-collection fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-009",
+        "to_ref": "MOD-feed",
+        "kind": "technical",
+        "reason": "Le module MOD-feed fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-009",
+        "to_ref": "MOD-android",
+        "kind": "technical",
+        "reason": "Le module MOD-android fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-010",
+        "to_ref": "MOD-collection",
+        "kind": "technical",
+        "reason": "Le module MOD-collection fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-010",
+        "to_ref": "MOD-feed",
+        "kind": "technical",
+        "reason": "Le module MOD-feed fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-010",
+        "to_ref": "MOD-android",
+        "kind": "technical",
+        "reason": "Le module MOD-android fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-011",
+        "to_ref": "MOD-collection",
+        "kind": "technical",
+        "reason": "Le module MOD-collection fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-011",
+        "to_ref": "MOD-feed",
+        "kind": "technical",
+        "reason": "Le module MOD-feed fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "FEAT-011",
+        "to_ref": "MOD-android",
+        "kind": "technical",
+        "reason": "Le module MOD-android fournit une partie du comportement ou de sa vérification.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "MOD-android",
+        "to_ref": "MOD-account",
+        "kind": "technical",
+        "reason": "Client Android utilise l’interface et les données de MOD-account.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "MOD-android",
+        "to_ref": "MOD-feed",
+        "kind": "technical",
+        "reason": "Client Android utilise l’interface et les données de MOD-feed.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "MOD-android",
+        "to_ref": "MOD-personalization",
+        "kind": "technical",
+        "reason": "Client Android utilise l’interface et les données de MOD-personalization.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "MOD-android",
+        "to_ref": "MOD-actions",
+        "kind": "technical",
+        "reason": "Client Android utilise l’interface et les données de MOD-actions.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "MOD-personalization",
+        "to_ref": "MOD-account",
+        "kind": "technical",
+        "reason": "Personnalisation utilise l’interface et les données de MOD-account.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "MOD-personalization",
+        "to_ref": "MOD-collection",
+        "kind": "technical",
+        "reason": "Personnalisation utilise l’interface et les données de MOD-collection.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "MOD-actions",
+        "to_ref": "MOD-account",
+        "kind": "technical",
+        "reason": "Actions sur les publications utilise l’interface et les données de MOD-account.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "MOD-actions",
+        "to_ref": "MOD-collection",
+        "kind": "technical",
+        "reason": "Actions sur les publications utilise l’interface et les données de MOD-collection.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "MOD-feed",
+        "to_ref": "MOD-account",
+        "kind": "technical",
+        "reason": "Fil utilise l’interface et les données de MOD-account.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "MOD-feed",
+        "to_ref": "MOD-collection",
+        "kind": "technical",
+        "reason": "Fil utilise l’interface et les données de MOD-collection.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "MOD-feed",
+        "to_ref": "MOD-personalization",
+        "kind": "technical",
+        "reason": "Fil utilise l’interface et les données de MOD-personalization.",
+        "status": "proposed"
+      },
+      {
+        "from_ref": "MOD-feed",
+        "to_ref": "MOD-actions",
+        "kind": "technical",
+        "reason": "Fil utilise l’interface et les données de MOD-actions.",
+        "status": "proposed"
+      }
+    ],
+    "milestones": [
+      {
+        "id": "MVP",
+        "kind": "mvp",
+        "criteria": [
+          "Dès la première connexion, une personne peut parcourir des veillups, identifier leur auteur et accéder à leur source si elle le souhaite.",
+          "Une personne peut lire l’article dans le veillup lorsque l’auteur fournit le texte original et en autorise l’affichage. Le fil présente le texte par chapitre lorsque la source est structurée en chapitres.",
+          "Le fil place les veillups admissibles jamais vus en premier. La personne peut adapter sa sélection et retrouve ses thématiques et favoris en se reconnectant au même compte.",
+          "La collecte couvre l’IA, le développement logiciel et l’infrastructure. Veillup récupère les sources directement auprès de leurs auteurs. Une source collectée plusieurs fois donne un seul veillup, et le fil reste utilisable si un flux ou une API est temporairement indisponible.",
+          "Chacune des onze fonctionnalités indispensables est livrée et ses critères de réussite sont étayés."
+        ],
+        "status": "open",
+        "evidence_refs": []
+      }
+    ],
+    "public_contracts": [],
+    "stability_criteria": [],
+    "stability_approval_ref": null
+  },
+  "release_details": [
+    {
+      "version": "0.1.0",
+      "detail": "detailed"
+    }
+  ],
+  "tickets": [
+    {
+      "key": "TICKET-poste",
+      "title": "Préparer l’environnement de développement Windows",
+      "version": "0.1.0",
+      "change_refs": [
+        "CHANGE-poste"
+      ],
+      "item_refs": [
+        "FEAT-001",
+        "FEAT-002",
+        "FEAT-010"
+      ],
+      "outcome": "Depuis un nouveau terminal Codex ouvert dans Veillup, les outils de développement et de vérification Android et serveur répondent. Le poste permet de démarrer ou joindre un émulateur et un moteur Docker Linux. C'est la première issue demandée pendant l'architecture.",
+      "acceptance_criteria": [
+        "Node LTS, npm, JDK et outils SDK Android accessibles ; versions compatibles avec Expo et Gradle identifiées et consignées.",
+        "Android Studio/SDK ou installation équivalente repérée, `ANDROID_HOME` et `JAVA_HOME` configurés si nécessaires ; `adb` et `emulator` répondent, un AVD de téléphone est listé, l'émulateur atteint l'état `device` et termine son démarrage.",
+        "Codex peut lire Logcat dans le même contexte et Maestro CLI répond ; versions et AVD consignés. Le scénario de l'application sera éprouvé avec le socle Android.",
+        "Docker Engine Linux est joignable et Docker Compose répond dans le terminal Codex.",
+        "Un Python 3 maintenu est accessible et peut exécuter un validateur Toolkit ; le chemin utilisé est documenté.",
+        "Les commandes, résultats effectivement observés, éventuelles installations réalisées avec l'utilisateur, et problèmes restants sont consignés de façon reproductible sans secrets."
+      ],
+      "depends_on": [],
+      "external_blockers": [],
+      "agent_ready": true,
+      "issue": {
+        "number": 1,
+        "url": "https://github.com/val-brlt/veillup/issues/1"
+      }
+    },
+    {
+      "key": "TICKET-socle-serveur",
+      "title": "Démarrer le serveur de test et vérifier l’accès au compte",
+      "version": "0.1.0",
+      "change_refs": [
+        "CHANGE-socle-serveur"
+      ],
+      "item_refs": [
+        "FEAT-001",
+        "FEAT-010"
+      ],
+      "outcome": "Un développeur peut lancer et arrêter un environnement Veillup local et isolé, créer un compte de test, ouvrir et fermer une session, récupérer l'accès au même compte et exercer une requête authentifiée. La base et le contrat HTTP sont reproductibles.",
+      "acceptance_criteria": [
+        "Fastify TypeScript et PostgreSQL démarrent et s'arrêtent via des commandes documentées, avec configuration de test isolée, disponibilité observable et logs exploitables.",
+        "Les migrations Drizzle s'appliquent sur base vide et existante ; des données synthétiques peuvent être initialisées et réinitialisées de façon déterministe.",
+        "Le contrat REST/JSON de test est documenté via OpenAPI et les schémas HTTP sont vérifiés ; les réponses et erreurs structurées respectent le contrat.",
+        "Better Auth permet création, connexion, déconnexion et récupération avec e-mail capturé en test ; le lien expire, ne peut être réutilisé et retrouve la même identité de compte.",
+        "Une session absente, expirée ou révoquée et une tentative d'accès à un autre compte sont refusées. La réponse de récupération est générique et les secrets, mots de passe et jetons restent hors des logs et du dépôt.",
+        "Les vérifications serveur (types, lint, routes, intégration PostgreSQL, migrations et isolation) sont reproductibles, et les premiers contrôles GitHub Actions sont configurés dans les quotas retenus après vérification de faisabilité. Un échec de contrôle est détectable."
+      ],
+      "depends_on": [
+        "TICKET-poste"
+      ],
+      "external_blockers": [],
+      "agent_ready": true,
+      "issue": {
+        "number": 2,
+        "url": "https://github.com/val-brlt/veillup/issues/2"
+      }
+    },
+    {
+      "key": "TICKET-socle-android",
+      "title": "Compiler et tester le premier client Android connecté",
+      "version": "0.1.0",
+      "change_refs": [
+        "CHANGE-socle-android"
+      ],
+      "item_refs": [
+        "FEAT-001",
+        "FEAT-002",
+        "SCREEN-001",
+        "SCREEN-004"
+      ],
+      "outcome": "Le build de développement Expo Veillup s'installe sur l'émulateur Windows. Il peut atteindre le serveur de test, ouvrir une session de test et montrer le premier écran de fil avec données contrôlées conformément à la structure UX approuvée. Un scénario Maestro est rejouable depuis Codex.",
+      "acceptance_criteria": [
+        "Le projet React Native TypeScript avec Expo est compilable dans la configuration Android compatible identifiée, installé et lancé sur l'émulateur depuis le poste préparé.",
+        "Un compte de test peut se connecter via Better Auth à l'API locale ; la session est stockée de façon sécurisée, une erreur récupérable est visible et la déconnexion ferme l'accès privé.",
+        "Le client peut afficher le fil de test depuis les données contrôlées. La structure de l'écran et les états de connexion reprennent les conventions approuvées ; les commandes vérifiées ont des libellés accessibles.",
+        "Un scénario Maestro documenté démontre le lancement, la connexion et l'affichage de test ; captures, logs et statut du scénario sont récupérables depuis Codex.",
+        "Contrôles de types, lint et tests client des états mis en œuvre sont reproductibles ; les contrôles rapides côté client sont intégrés aux vérifications automatisées lorsque compatibles avec le budget gratuit."
+      ],
+      "depends_on": [
+        "TICKET-socle-serveur"
+      ],
+      "external_blockers": [],
+      "agent_ready": true,
+      "issue": {
+        "number": 3,
+        "url": "https://github.com/val-brlt/veillup/issues/3"
+      }
+    },
+    {
+      "key": "TICKET-openai-actualites",
+      "title": "Collecter les actualités OpenAI avec une identité de source stable",
+      "version": "0.1.0",
+      "change_refs": [
+        "CHANGE-collecte-initiale"
+      ],
+      "item_refs": [
+        "FEAT-009",
+        "FEAT-010",
+        "FEAT-011",
+        "FLOW-002",
+        "ACT-010"
+      ],
+      "outcome": "Le premier accès direct au catalogue est vérifiable de bout en bout, de l'observation d'une entrée OpenAI à un veillup admissible et consultable par les modules serveur. Les mécanismes communs de collecte, de normalisation et de déduplication sont exerçables sur données de test et réutilisables par les trois autres listes.",
+      "acceptance_criteria": [
+        "Vérifier la couverture, les métadonnées, les conditions d'accès, de cadence et de réutilisation de la liste OpenAI Actualités via le RSS direct observé. Consigner les preuves, activer uniquement un accès dont les conditions le permettent ; si l'accès ne peut être activé, documenter son état et exercer les règles communes à partir d'échantillons synthétiques.",
+        "Un auteur et ses accès configurés peuvent être activés/désactivés ; un accès déclenchable manuellement et périodiquement (six heures par défaut, ajustable) produit un résultat et un diagnostic indépendants de l'API.",
+        "Les originaux comportant auteur, titre, date originale et URL validée deviennent des veillups. Champs obligatoires manquants exclus ; description, image et texte facultatifs repris seulement selon disponibilité et conditions d'affichage. Conserver provenance et signaux éditoriaux disponibles.",
+        "Rejeu et ingestion simultanée d'une même source donnent un seul identifiant stable ; alias uniquement sur équivalence attestée ; deux originaux distincts restent distincts. Vérifier les contraintes avec PostgreSQL et des fixtures contrôlées.",
+        "Une panne, une limitation ou une redirection inattendue se diagnostique par accès et préserve le catalogue déjà admissible ; la reprise fonctionne et les destinations internes sont protégées.",
+        "Un déclenchement de collecte de test et la consultation des veillups admissibles sont reproductibles avec migrations, données de test, logs et tests de normalisation/déduplication. Déclenchement réservé à l'exploitation."
+      ],
+      "depends_on": [
+        "TICKET-socle-serveur"
+      ],
+      "external_blockers": [],
+      "agent_ready": true,
+      "issue": {
+        "number": 4,
+        "url": "https://github.com/val-brlt/veillup/issues/4"
+      }
+    },
+    {
+      "key": "TICKET-openai-publications",
+      "title": "Vérifier et intégrer les publications de recherche OpenAI",
+      "version": "0.1.0",
+      "change_refs": [
+        "CHANGE-collecte-initiale"
+      ],
+      "item_refs": [
+        "FEAT-009",
+        "FEAT-010",
+        "FEAT-011",
+        "FLOW-002"
+      ],
+      "outcome": "Les publications de recherche de la liste OpenAI sont représentées par des veillups uniques lorsque leurs conditions et métadonnées le permettent. La couverture du RSS Actualités est évaluée et le complément direct approprié établi, avec un résultat explicite pour les publications manquantes.",
+      "acceptance_criteria": [
+        "Comparer la liste de publications de recherche avec le RSS OpenAI et documenter la couverture, dont les originaux absents relevés pendant l'architecture ; vérifier les modalités et conditions de tout accès complémentaire direct.",
+        "Configurer et activer l'accès adapté seulement si autorisé et exploitable. À défaut, consigner les raisons, les éléments manquants et l'état d'activation, sans bloquer les autres accès.",
+        "Les données admissibles conservent titre, auteur OpenAI, date et URL originale, provenance et signaux éditoriaux disponibles ; description, image et texte suivent les conditions de réutilisation.",
+        "Les observations communes à Actualités et Publications convergent vers un seul veillup stable ; rejeu et publications distinctes vérifiés par échantillons synthétiques, avec erreurs et reprise isolées par accès.",
+        "Le résultat de couverture et les vérifications reproductibles sont disponibles pour l'examen du catalogue et du classement."
+      ],
+      "depends_on": [
+        "TICKET-openai-actualites"
+      ],
+      "external_blockers": [],
+      "agent_ready": true,
+      "issue": {
+        "number": 5,
+        "url": "https://github.com/val-brlt/veillup/issues/5"
+      }
+    },
+    {
+      "key": "TICKET-anthropic-articles",
+      "title": "Intégrer les articles Claude d’Anthropic",
+      "version": "0.1.0",
+      "change_refs": [
+        "CHANGE-collecte-initiale"
+      ],
+      "item_refs": [
+        "FEAT-009",
+        "FEAT-010",
+        "FEAT-011",
+        "FLOW-002"
+      ],
+      "outcome": "Les articles Claude compatibles avec les exigences du MVP alimentent le catalogue sous l'auteur Anthropic à partir d'un accès direct autorisé. L'intégration fournit les preuves de couverture et d'admission nécessaires au premier fil.",
+      "acceptance_criteria": [
+        "Vérifier le RSS direct observé et sa couverture de la liste Articles Claude, les métadonnées disponibles, les conditions d'accès, limites et droits d'affichage. Activer uniquement si les preuves le permettent ; sinon consigner le résultat et conserver l'accès inactif.",
+        "Les originaux admissibles conservent l'auteur cohérent, titre, date et URL originale, provenance et signaux éditoriaux ; une description, image ou texte ne sont repris que selon disponibilité et conditions.",
+        "Le collecteur réutilise les règles communes d'admission et d'identité ; rejouer les entrées conserve un seul veillup par original, les originaux distincts restent uniques et une panne de cet accès n'efface pas les veillups déjà collectés.",
+        "Échantillons synthétiques, résultat de couverture, tests de normalisation et d'erreur/reprise permettent de vérifier l'intégration indépendamment d'un appel réel."
+      ],
+      "depends_on": [
+        "TICKET-openai-actualites"
+      ],
+      "external_blockers": [],
+      "agent_ready": true,
+      "issue": {
+        "number": 6,
+        "url": "https://github.com/val-brlt/veillup/issues/6"
+      }
+    },
+    {
+      "key": "TICKET-anthropic-news",
+      "title": "Vérifier et intégrer les actualités Anthropic",
+      "version": "0.1.0",
+      "change_refs": [
+        "CHANGE-collecte-initiale"
+      ],
+      "item_refs": [
+        "FEAT-009",
+        "FEAT-010",
+        "FEAT-011",
+        "FLOW-002"
+      ],
+      "outcome": "Une méthode d'accès direct appropriée est vérifiée pour Anthropic News. Lorsqu'elle est justifiée et autorisée, les actualités admissibles rejoignent le catalogue ; dans le cas contraire, le choix et l'état d'attente sont explicites, et les autres intégrations continuent.",
+      "acceptance_criteria": [
+        "Établir la méthode d'accès direct la mieux adaptée à la liste Anthropic News, en vérifiant couverture, conditions d'accès, cadence et droits. Consigner les preuves et les limites ; aucune activation tant que les conditions et la faisabilité sont indéterminées.",
+        "Si l'accès est exploitable, intégrer les données admissibles selon les règles communes du catalogue et préserver titre, auteur Anthropic, date et URL originale, provenance et signaux éditoriaux disponibles. En cas d'accès indisponible, documenter le résultat et laisser les accès autorisés fonctionner.",
+        "Éprouver admission, rejeu, absence de doublons, origine distincte et isolation des pannes au moyen d'échantillons synthétiques ; les contenus existants restent consultables après un incident.",
+        "Le résultat de couverture, les modalités retenues ou le motif de non-activation et les vérifications reproductibles sont disponibles pour l'examen du catalogue et du classement."
+      ],
+      "depends_on": [
+        "TICKET-openai-actualites"
+      ],
+      "external_blockers": [],
+      "agent_ready": true,
+      "issue": {
+        "number": 7,
+        "url": "https://github.com/val-brlt/veillup/issues/7"
+      }
+    },
+    {
+      "key": "TICKET-fil-general",
+      "title": "Parcourir sur Android les veillups réellement collectés",
+      "version": "0.1.0",
+      "change_refs": [
+        "CHANGE-fil-general"
+      ],
+      "item_refs": [
+        "FEAT-001",
+        "FEAT-002",
+        "FEAT-006",
+        "FEAT-009",
+        "FEAT-010",
+        "FEAT-011",
+        "FLOW-001",
+        "FLOW-002",
+        "SCREEN-004",
+        "ACT-001",
+        "ACT-005",
+        "ACT-008",
+        "ACT-010"
+      ],
+      "outcome": "Sur l'émulateur, une personne connectée au compte de test accède à un premier fil général qui présente les originaux admissibles des accès autorisés. Elle parcourt les veillups et peut ouvrir leur source. Le parcours permet de vérifier en conditions intégrées ces premières collectes et de préparer la décision de classement.",
+      "acceptance_criteria": [
+        "Le fil de test se charge avec une sélection issue des auteurs actifs, à partir de véritables publications admissibles des accès dont les preuves ont été établies ; l'API refuse une session non valide et isole les parcours entre comptes.",
+        "Une couverture par écran reprend la maquette r2 : titre, auteur, date et lien d'origine accessible, informations facultatives disponibles selon droits, présentation lisible en l'absence d'image ou de description.",
+        "La navigation verticale passe d'un veillup au suivant et charge la suite disponible. L'ordre des identifiants est établi au début du parcours, la continuation est liée au compte, la même source ne se répète pas et la fin est explicite.",
+        "Le lien ouvre l'URL de la source d'origine. Une erreur de chargement peut être rejouée avec la continuation connue ; un incident sur un accès laisse les veillups déjà collectés consultables et les autres accès autorisés actifs.",
+        "Un scénario Maestro et les tests associés démontrent le parcours général, avec des fixtures contrôlées et une preuve intégrée sur données admissibles réellement collectées. Captures, traces et erreurs sont inspectables ; les commandes du parcours vérifié possèdent des noms accessibles.",
+        "Le résultat d'intégration indique la couverture effective des quatre listes, les limites d'accès et les signaux éditoriaux conservés, afin de reprendre Q-classification et Q-catalogue avec des observations réelles."
+      ],
+      "depends_on": [
+        "TICKET-socle-android",
+        "TICKET-openai-publications",
+        "TICKET-anthropic-articles",
+        "TICKET-anthropic-news"
+      ],
+      "external_blockers": [],
+      "agent_ready": true,
+      "issue": {
+        "number": 8,
+        "url": "https://github.com/val-brlt/veillup/issues/8"
+      }
+    }
+  ],
+  "tracker": {
+    "repository": "val-brlt/veillup",
+    "project_mode": "enabled",
+    "project_url": "https://github.com/users/val-brlt/projects/2",
+    "ready_label": "ready-for-agent"
+  },
+  "approval": {
+    "status": "approved",
+    "evidence_ref": "Conversation Veillup du 2026-12-20 : « Oui, j’approuve le dossier corrigé » pour le manifeste SHA-256 0e83aa8897585503fc30259b8f596182eecf3d34e30d5bce93d6137deff0ca70.",
+    "reviewed_digest": "0e83aa8897585503fc30259b8f596182eecf3d34e30d5bce93d6137deff0ca70"
+  },
+  "publication": {
+    "status": "complete",
+    "authorization_ref": "Conversation Veillup du 2026-12-20 : « Oui, j’autorise la publication du lot inchangé » pour le manifeste SHA-256 0e83aa8897585503fc30259b8f596182eecf3d34e30d5bce93d6137deff0ca70 sur val-brlt/veillup.",
+    "verified_evidence_ref": "Lecture de retour GitHub du 2026-12-20 : 29 opérations réconciliées, résultats et identifiants dans .scratch/project-planning/mvp/remote-results.json ; https://github.com/users/val-brlt/projects/2 ; https://github.com/val-brlt/veillup/milestone/1"
+  },
+  "handoff": {
+    "development_ready": true,
+    "blockers": []
+  }
+}
